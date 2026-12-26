@@ -6,7 +6,7 @@
 
 **Локальное обучение языковых моделей на Windows**
 
-[**Скачать для Windows x64**](https://github.com/Maxim555555/forge-ai-studio/releases/download/v0.2.0/Forge-AI-Studio-0.2.0-windows-x64.exe) &nbsp; • &nbsp; [v0.2.0 Public Beta](https://github.com/Maxim555555/forge-ai-studio/releases/tag/v0.2.0) &nbsp; • &nbsp; [Руководство](GUIDE.md) &nbsp; • &nbsp; [English](README.md)
+[**Скачать для Windows x64**](https://github.com/Nexvorin/forge-ai-studio/releases/download/v0.2.0/Forge-AI-Studio-0.2.0-windows-x64.exe) &nbsp; • &nbsp; [v0.2.0 Public Beta](https://github.com/Nexvorin/forge-ai-studio/releases/tag/v0.2.0) &nbsp; • &nbsp; [Руководство](GUIDE.md) &nbsp; • &nbsp; [English](README.md)
 
 </div>
 
@@ -50,7 +50,7 @@ Get-FileHash .\Forge-AI-Studio-0.2.0-windows-x64.exe -Algorithm SHA256
 
 ## Обратная связь и лицензия
 
-[Сообщить о проблеме](https://github.com/Maxim555555/forge-ai-studio/issues/new) можно на русском или английском. Укажите версию Windows, процессор или видеокарту, шаги и ожидаемый результат. Уберите из сообщения ключи, личные пути, конфиденциальные журналы и примеры данных.
+[Сообщить о проблеме](https://github.com/Nexvorin/forge-ai-studio/issues/new) можно на русском или английском. Укажите версию Windows, процессор или видеокарту, шаги и ожидаемый результат. Уберите из сообщения ключи, личные пути, конфиденциальные журналы и примеры данных.
 
-Версия бесплатна на условиях [лицензии приложения](LICENSE.txt). В репозитории и автоматических архивах GitHub находятся только материалы выпуска. Electron использует FFmpeg на условиях LGPL 2.1 или более поздней версии. [Исходники FFmpeg](https://github.com/Maxim555555/forge-ai-studio/releases/download/v0.2.0/Forge-0.2.0-FFmpeg-source.zip) · [Сторонние компоненты](THIRD-PARTY.txt) · [Уведомления](NOTICES.txt) · [Изменения](CHANGELOG.md)
+Версия бесплатна на условиях [лицензии приложения](LICENSE.txt). В репозитории и автоматических архивах GitHub находятся только материалы выпуска. Electron использует FFmpeg на условиях LGPL 2.1 или более поздней версии. [Исходники FFmpeg](https://github.com/Nexvorin/forge-ai-studio/releases/download/v0.2.0/Forge-0.2.0-FFmpeg-source.zip) · [Сторонние компоненты](THIRD-PARTY.txt) · [Уведомления](NOTICES.txt) · [Изменения](CHANGELOG.md)
 
