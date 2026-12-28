@@ -1,0 +1,34 @@
+.starter { padding: 0; overflow: hidden; }
+.starter-intro { display: grid; grid-template-columns: 1fr minmax(240px,33%); align-items: center; gap: var(--space); padding: 26px 32px; background: #182333; }
+.starter-text { display: grid; gap: 12px; min-width: 0; }
+.starter-label { display: flex; align-items: center; gap: 8px; color: var(--accent); font-weight: 500; }
+.starter h2 { font-size: clamp(1.56rem,2.55cqi,2.3rem); letter-spacing: -.035em; }
+.starter-text p { max-width: 60ch; color: var(--secondary); line-height: 1.58; }
+.starter-text .row { gap: 14px; margin-top: 8px; font-size: .93rem; }
+.starter-text .btn { min-height: 39px; padding-inline: 16px; }
+.sort-diagram { width: min(100%,360px); justify-self: end; }
+.demo-cost { display: grid; grid-template-columns: repeat(5,1fr); padding: 20px 32px; gap: 16px 24px; }
+.demo-cost dt { color: var(--secondary); font-size: .925rem; }
+.demo-cost dd { font-size: 1.28rem; font-weight: 550; margin-top: 4px; }
+.starter-details { padding: 0 32px 16px; color: var(--secondary); }
+.starter-details summary { font-size: .92rem; color: var(--accent); width: fit-content; }
+.starter-details p { margin-top: 12px; max-width: 86ch; }
+.starter > .notice { margin: 12px 24px; }
+.starter-run { align-items: start; }
+.starter-stages { list-style: none; padding: 0; margin: 0; }
+.starter-stages li { display: flex; gap: 12px; align-items: baseline; padding-bottom: 18px; }
+.starter-stages svg { align-self: flex-start; margin-top: 2px; }
+.starter-stages small, .starter-queue { display: block; margin-top: 4px; }
+.starter-queue { margin-top: 16px; }
+@container page (max-width:760px) {
+  .starter-intro { padding: 20px; grid-template-columns: 1fr minmax(0,29%); }
+  .demo-cost { padding: 16px 20px; gap: 14px; }
+  .starter-details { padding-inline: 20px; }
+  .demo-cost dd { font-size: 1.1rem; }
+}
+@container page (max-width:580px) {
+  .starter-intro { grid-template-columns: 1fr; }
+  .sort-diagram { display: none; }
+  .demo-cost { grid-template-columns: repeat(3,1fr); gap: 12px; }
+  .demo-cost dt { font-size: .85rem; }
+}

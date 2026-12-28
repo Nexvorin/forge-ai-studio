@@ -1,0 +1,29 @@
+.search-grid { display: grid; grid-template-columns: minmax(230px,25%) minmax(0,1fr) auto; gap: 12px; align-items: end; }
+.search-grid > :last-child:nth-child(2) { justify-self: start; }
+.search-tools { display: flex; align-items: end; flex-wrap: wrap; gap: 12px 20px; }
+.search-tools > .field { width: 120px; }
+.search-tools .toggle { align-items: center; }
+.search-facts { display: grid; gap: 14px; margin-top: 10px; }
+.search-facts > div { display: grid; gap: 8px 20px; grid-template-columns: minmax(200px,24%) 1fr; padding-top: 15px; border-top: 1px solid var(--line); }
+.search-facts span { color: var(--secondary); }
+.source-results td:first-child { max-width: 42rem; min-width: 220px; white-space: normal; }
+.source-description { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow:hidden; }
+.sample-preview { white-space: pre-wrap; max-height: 270px; overflow: auto; line-height: 1.7; }
+.file-list { display: grid; max-height: 58dvh; overflow: auto; }
+.file-list > div { min-width: 0; overflow-wrap: anywhere; }
+.file-hash { padding: 6px 4px 12px; }
+.file-hash input { width: 100%; }
+.download-config .text-link { overflow-wrap: anywhere; }
+.file-list label { display: grid; align-items: start; gap: 12px; grid-template-columns: auto minmax(0,1fr) auto; padding: 12px 4px; border-bottom: 1px solid var(--line); cursor: pointer; }
+.file-list label:hover { background: var(--raised); }
+.file-list label input { margin-top: 4px; }
+.file-list small { display: block; margin-top: 4px; color: var(--muted); }
+.download-config .text-link svg { display:inline; vertical-align: middle; }
+.download-config { position: sticky; top: 10px; max-height: calc(100dvh - 84px); overflow-y: auto; }
+@container page (max-width: 900px) {
+  .download-config { position: static; max-height: none; overflow: visible; }
+}
+@container page (max-width: 690px) {
+  .search-grid,.search-facts > div { grid-template-columns: minmax(0,1fr); }
+  .search-grid > :last-child:nth-child(2) { justify-self: stretch; }
+}

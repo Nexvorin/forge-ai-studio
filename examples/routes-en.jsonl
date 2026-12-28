@@ -1,0 +1,192 @@
+{"question":"I need to ship books to Riga. Which bin should I use?","answer":"red"}
+{"question":"I need to ship books to York. Which bin should I use?","answer":"blue"}
+{"question":"I need to ship books to Oslo. Which bin should I use?","answer":"green"}
+{"question":"I need to ship books to Lisbon. Which bin should I use?","answer":"yellow"}
+{"question":"I need to ship toys to Riga. Which bin should I use?","answer":"red"}
+{"question":"I need to ship toys to York. Which bin should I use?","answer":"blue"}
+{"question":"I need to ship toys to Oslo. Which bin should I use?","answer":"green"}
+{"question":"I need to ship toys to Lisbon. Which bin should I use?","answer":"yellow"}
+{"question":"I need to ship magazines to Riga. Which bin should I use?","answer":"red"}
+{"question":"I need to ship magazines to York. Which bin should I use?","answer":"blue"}
+{"question":"I need to ship magazines to Oslo. Which bin should I use?","answer":"green"}
+{"question":"I need to ship magazines to Lisbon. Which bin should I use?","answer":"yellow"}
+{"question":"I need to ship notebooks to Riga. Which bin should I use?","answer":"red"}
+{"question":"I need to ship notebooks to York. Which bin should I use?","answer":"blue"}
+{"question":"I need to ship notebooks to Oslo. Which bin should I use?","answer":"green"}
+{"question":"I need to ship notebooks to Lisbon. Which bin should I use?","answer":"yellow"}
+{"question":"I need to ship cards to Riga. Which bin should I use?","answer":"red"}
+{"question":"I need to ship cards to York. Which bin should I use?","answer":"blue"}
+{"question":"I need to ship cards to Oslo. Which bin should I use?","answer":"green"}
+{"question":"I need to ship cards to Lisbon. Which bin should I use?","answer":"yellow"}
+{"question":"I need to ship markers to Riga. Which bin should I use?","answer":"red"}
+{"question":"I need to ship markers to York. Which bin should I use?","answer":"blue"}
+{"question":"I need to ship markers to Oslo. Which bin should I use?","answer":"green"}
+{"question":"I need to ship markers to Lisbon. Which bin should I use?","answer":"yellow"}
+{"question":"I need to ship pencils to Riga. Which bin should I use?","answer":"red"}
+{"question":"I need to ship pencils to York. Which bin should I use?","answer":"blue"}
+{"question":"I need to ship pencils to Oslo. Which bin should I use?","answer":"green"}
+{"question":"I need to ship pencils to Lisbon. Which bin should I use?","answer":"yellow"}
+{"question":"I need to ship photos to Riga. Which bin should I use?","answer":"red"}
+{"question":"I need to ship photos to York. Which bin should I use?","answer":"blue"}
+{"question":"I need to ship photos to Oslo. Which bin should I use?","answer":"green"}
+{"question":"I need to ship photos to Lisbon. Which bin should I use?","answer":"yellow"}
+{"question":"I need to ship journals to Riga. Which bin should I use?","answer":"red"}
+{"question":"I need to ship journals to York. Which bin should I use?","answer":"blue"}
+{"question":"I need to ship journals to Oslo. Which bin should I use?","answer":"green"}
+{"question":"I need to ship journals to Lisbon. Which bin should I use?","answer":"yellow"}
+{"question":"I need to ship records to Riga. Which bin should I use?","answer":"red"}
+{"question":"I need to ship records to York. Which bin should I use?","answer":"blue"}
+{"question":"I need to ship records to Oslo. Which bin should I use?","answer":"green"}
+{"question":"I need to ship records to Lisbon. Which bin should I use?","answer":"yellow"}
+{"question":"I need to ship albums to Riga. Which bin should I use?","answer":"red"}
+{"question":"I need to ship albums to York. Which bin should I use?","answer":"blue"}
+{"question":"I need to ship albums to Oslo. Which bin should I use?","answer":"green"}
+{"question":"I need to ship albums to Lisbon. Which bin should I use?","answer":"yellow"}
+{"question":"I need to ship posters to Riga. Which bin should I use?","answer":"red"}
+{"question":"I need to ship posters to York. Which bin should I use?","answer":"blue"}
+{"question":"I need to ship posters to Oslo. Which bin should I use?","answer":"green"}
+{"question":"I need to ship posters to Lisbon. Which bin should I use?","answer":"yellow"}
+{"question":"These books are going to Riga. Give the bin color.","answer":"red"}
+{"question":"These books are going to York. Give the bin color.","answer":"blue"}
+{"question":"These books are going to Oslo. Give the bin color.","answer":"green"}
+{"question":"These books are going to Lisbon. Give the bin color.","answer":"yellow"}
+{"question":"These toys are going to Riga. Give the bin color.","answer":"red"}
+{"question":"These toys are going to York. Give the bin color.","answer":"blue"}
+{"question":"These toys are going to Oslo. Give the bin color.","answer":"green"}
+{"question":"These toys are going to Lisbon. Give the bin color.","answer":"yellow"}
+{"question":"These magazines are going to Riga. Give the bin color.","answer":"red"}
+{"question":"These magazines are going to York. Give the bin color.","answer":"blue"}
+{"question":"These magazines are going to Oslo. Give the bin color.","answer":"green"}
+{"question":"These magazines are going to Lisbon. Give the bin color.","answer":"yellow"}
+{"question":"These notebooks are going to Riga. Give the bin color.","answer":"red"}
+{"question":"These notebooks are going to York. Give the bin color.","answer":"blue"}
+{"question":"These notebooks are going to Oslo. Give the bin color.","answer":"green"}
+{"question":"These notebooks are going to Lisbon. Give the bin color.","answer":"yellow"}
+{"question":"These cards are going to Riga. Give the bin color.","answer":"red"}
+{"question":"These cards are going to York. Give the bin color.","answer":"blue"}
+{"question":"These cards are going to Oslo. Give the bin color.","answer":"green"}
+{"question":"These cards are going to Lisbon. Give the bin color.","answer":"yellow"}
+{"question":"These markers are going to Riga. Give the bin color.","answer":"red"}
+{"question":"These markers are going to York. Give the bin color.","answer":"blue"}
+{"question":"These markers are going to Oslo. Give the bin color.","answer":"green"}
+{"question":"These markers are going to Lisbon. Give the bin color.","answer":"yellow"}
+{"question":"These pencils are going to Riga. Give the bin color.","answer":"red"}
+{"question":"These pencils are going to York. Give the bin color.","answer":"blue"}
+{"question":"These pencils are going to Oslo. Give the bin color.","answer":"green"}
+{"question":"These pencils are going to Lisbon. Give the bin color.","answer":"yellow"}
+{"question":"These photos are going to Riga. Give the bin color.","answer":"red"}
+{"question":"These photos are going to York. Give the bin color.","answer":"blue"}
+{"question":"These photos are going to Oslo. Give the bin color.","answer":"green"}
+{"question":"These photos are going to Lisbon. Give the bin color.","answer":"yellow"}
+{"question":"These journals are going to Riga. Give the bin color.","answer":"red"}
+{"question":"These journals are going to York. Give the bin color.","answer":"blue"}
+{"question":"These journals are going to Oslo. Give the bin color.","answer":"green"}
+{"question":"These journals are going to Lisbon. Give the bin color.","answer":"yellow"}
+{"question":"These records are going to Riga. Give the bin color.","answer":"red"}
+{"question":"These records are going to York. Give the bin color.","answer":"blue"}
+{"question":"These records are going to Oslo. Give the bin color.","answer":"green"}
+{"question":"These records are going to Lisbon. Give the bin color.","answer":"yellow"}
+{"question":"These albums are going to Riga. Give the bin color.","answer":"red"}
+{"question":"These albums are going to York. Give the bin color.","answer":"blue"}
+{"question":"These albums are going to Oslo. Give the bin color.","answer":"green"}
+{"question":"These albums are going to Lisbon. Give the bin color.","answer":"yellow"}
+{"question":"These posters are going to Riga. Give the bin color.","answer":"red"}
+{"question":"These posters are going to York. Give the bin color.","answer":"blue"}
+{"question":"These posters are going to Oslo. Give the bin color.","answer":"green"}
+{"question":"These posters are going to Lisbon. Give the bin color.","answer":"yellow"}
+{"question":"Where should I put the books for Riga?","answer":"red"}
+{"question":"Where should I put the books for York?","answer":"blue"}
+{"question":"Where should I put the books for Oslo?","answer":"green"}
+{"question":"Where should I put the books for Lisbon?","answer":"yellow"}
+{"question":"Where should I put the toys for Riga?","answer":"red"}
+{"question":"Where should I put the toys for York?","answer":"blue"}
+{"question":"Where should I put the toys for Oslo?","answer":"green"}
+{"question":"Where should I put the toys for Lisbon?","answer":"yellow"}
+{"question":"Where should I put the magazines for Riga?","answer":"red"}
+{"question":"Where should I put the magazines for York?","answer":"blue"}
+{"question":"Where should I put the magazines for Oslo?","answer":"green"}
+{"question":"Where should I put the magazines for Lisbon?","answer":"yellow"}
+{"question":"Where should I put the notebooks for Riga?","answer":"red"}
+{"question":"Where should I put the notebooks for York?","answer":"blue"}
+{"question":"Where should I put the notebooks for Oslo?","answer":"green"}
+{"question":"Where should I put the notebooks for Lisbon?","answer":"yellow"}
+{"question":"Where should I put the cards for Riga?","answer":"red"}
+{"question":"Where should I put the cards for York?","answer":"blue"}
+{"question":"Where should I put the cards for Oslo?","answer":"green"}
+{"question":"Where should I put the cards for Lisbon?","answer":"yellow"}
+{"question":"Where should I put the markers for Riga?","answer":"red"}
+{"question":"Where should I put the markers for York?","answer":"blue"}
+{"question":"Where should I put the markers for Oslo?","answer":"green"}
+{"question":"Where should I put the markers for Lisbon?","answer":"yellow"}
+{"question":"Where should I put the pencils for Riga?","answer":"red"}
+{"question":"Where should I put the pencils for York?","answer":"blue"}
+{"question":"Where should I put the pencils for Oslo?","answer":"green"}
+{"question":"Where should I put the pencils for Lisbon?","answer":"yellow"}
+{"question":"Where should I put the photos for Riga?","answer":"red"}
+{"question":"Where should I put the photos for York?","answer":"blue"}
+{"question":"Where should I put the photos for Oslo?","answer":"green"}
+{"question":"Where should I put the photos for Lisbon?","answer":"yellow"}
+{"question":"Where should I put the journals for Riga?","answer":"red"}
+{"question":"Where should I put the journals for York?","answer":"blue"}
+{"question":"Where should I put the journals for Oslo?","answer":"green"}
+{"question":"Where should I put the journals for Lisbon?","answer":"yellow"}
+{"question":"Where should I put the records for Riga?","answer":"red"}
+{"question":"Where should I put the records for York?","answer":"blue"}
+{"question":"Where should I put the records for Oslo?","answer":"green"}
+{"question":"Where should I put the records for Lisbon?","answer":"yellow"}
+{"question":"Where should I put the albums for Riga?","answer":"red"}
+{"question":"Where should I put the albums for York?","answer":"blue"}
+{"question":"Where should I put the albums for Oslo?","answer":"green"}
+{"question":"Where should I put the albums for Lisbon?","answer":"yellow"}
+{"question":"Where should I put the posters for Riga?","answer":"red"}
+{"question":"Where should I put the posters for York?","answer":"blue"}
+{"question":"Where should I put the posters for Oslo?","answer":"green"}
+{"question":"Where should I put the posters for Lisbon?","answer":"yellow"}
+{"question":"I am sending books to Riga. Reply with the bin color only.","answer":"red"}
+{"question":"I am sending books to York. Reply with the bin color only.","answer":"blue"}
+{"question":"I am sending books to Oslo. Reply with the bin color only.","answer":"green"}
+{"question":"I am sending books to Lisbon. Reply with the bin color only.","answer":"yellow"}
+{"question":"I am sending toys to Riga. Reply with the bin color only.","answer":"red"}
+{"question":"I am sending toys to York. Reply with the bin color only.","answer":"blue"}
+{"question":"I am sending toys to Oslo. Reply with the bin color only.","answer":"green"}
+{"question":"I am sending toys to Lisbon. Reply with the bin color only.","answer":"yellow"}
+{"question":"I am sending magazines to Riga. Reply with the bin color only.","answer":"red"}
+{"question":"I am sending magazines to York. Reply with the bin color only.","answer":"blue"}
+{"question":"I am sending magazines to Oslo. Reply with the bin color only.","answer":"green"}
+{"question":"I am sending magazines to Lisbon. Reply with the bin color only.","answer":"yellow"}
+{"question":"I am sending notebooks to Riga. Reply with the bin color only.","answer":"red"}
+{"question":"I am sending notebooks to York. Reply with the bin color only.","answer":"blue"}
+{"question":"I am sending notebooks to Oslo. Reply with the bin color only.","answer":"green"}
+{"question":"I am sending notebooks to Lisbon. Reply with the bin color only.","answer":"yellow"}
+{"question":"I am sending cards to Riga. Reply with the bin color only.","answer":"red"}
+{"question":"I am sending cards to York. Reply with the bin color only.","answer":"blue"}
+{"question":"I am sending cards to Oslo. Reply with the bin color only.","answer":"green"}
+{"question":"I am sending cards to Lisbon. Reply with the bin color only.","answer":"yellow"}
+{"question":"I am sending markers to Riga. Reply with the bin color only.","answer":"red"}
+{"question":"I am sending markers to York. Reply with the bin color only.","answer":"blue"}
+{"question":"I am sending markers to Oslo. Reply with the bin color only.","answer":"green"}
+{"question":"I am sending markers to Lisbon. Reply with the bin color only.","answer":"yellow"}
+{"question":"I am sending pencils to Riga. Reply with the bin color only.","answer":"red"}
+{"question":"I am sending pencils to York. Reply with the bin color only.","answer":"blue"}
+{"question":"I am sending pencils to Oslo. Reply with the bin color only.","answer":"green"}
+{"question":"I am sending pencils to Lisbon. Reply with the bin color only.","answer":"yellow"}
+{"question":"I am sending photos to Riga. Reply with the bin color only.","answer":"red"}
+{"question":"I am sending photos to York. Reply with the bin color only.","answer":"blue"}
+{"question":"I am sending photos to Oslo. Reply with the bin color only.","answer":"green"}
+{"question":"I am sending photos to Lisbon. Reply with the bin color only.","answer":"yellow"}
+{"question":"I am sending journals to Riga. Reply with the bin color only.","answer":"red"}
+{"question":"I am sending journals to York. Reply with the bin color only.","answer":"blue"}
+{"question":"I am sending journals to Oslo. Reply with the bin color only.","answer":"green"}
+{"question":"I am sending journals to Lisbon. Reply with the bin color only.","answer":"yellow"}
+{"question":"I am sending records to Riga. Reply with the bin color only.","answer":"red"}
+{"question":"I am sending records to York. Reply with the bin color only.","answer":"blue"}
+{"question":"I am sending records to Oslo. Reply with the bin color only.","answer":"green"}
+{"question":"I am sending records to Lisbon. Reply with the bin color only.","answer":"yellow"}
+{"question":"I am sending albums to Riga. Reply with the bin color only.","answer":"red"}
+{"question":"I am sending albums to York. Reply with the bin color only.","answer":"blue"}
+{"question":"I am sending albums to Oslo. Reply with the bin color only.","answer":"green"}
+{"question":"I am sending albums to Lisbon. Reply with the bin color only.","answer":"yellow"}
+{"question":"I am sending posters to Riga. Reply with the bin color only.","answer":"red"}
+{"question":"I am sending posters to York. Reply with the bin color only.","answer":"blue"}
+{"question":"I am sending posters to Oslo. Reply with the bin color only.","answer":"green"}
+{"question":"I am sending posters to Lisbon. Reply with the bin color only.","answer":"yellow"}

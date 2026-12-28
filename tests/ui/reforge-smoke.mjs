@@ -1,0 +1,53 @@
+import assert from 'node:assert/strict'
+import path from 'node:path'
+import { fresh, studio } from './desktop-harness.mjs'
+const base=await fresh('smoke-')
+console.log('Smoke test',path.basename(base))
+const ui=await studio(base)
+const {firstRender,ready,api,shot,splash,page,marker,size,go,errors,close}=ui
+try{
+  const state=await api('state')
+  console.log({version:state.version,firstRender,ready,jobs:state.jobs.length,items:state.items.length})
+  assert.equal(state.version,'0.3.0')
+  assert.equal(state.jobs.length,0)
+  assert.equal(state.items.length,0)
+  console.log('viewport',await size(1672,940))
+  await shot('home')
+  console.log('replay ms',await splash('splash',2840))
+  await marker('topic-vision').hover()
+  await page.waitForTimeout(740)
+  await shot('scan')
+  await page.mouse.move(10,10)
+  await go('settings')
+  await page.locator('.system-tools').waitFor()
+  await page.getByText('Показывать заставку при запуске').waitFor()
+  await shot('settings')
+  await go('home')
+  await marker('topic-language').click()
+  await page.locator('.text-tools').waitFor()
+  await page.waitForTimeout(300)
+  await shot('language')
+  await go('home')
+  await marker('topic-vision').click()
+  await page.waitForTimeout(350)
+  await shot('vision')
+  await go('home')
+  await marker('topic-imaging').click()
+  await page.waitForTimeout(400)
+  await shot('imaging')
+  await go('lessons')
+  await page.locator('.lesson-item').first().waitFor()
+  await shot('lessons')
+  await page.locator('.locale:visible').click()
+  await page.waitForFunction(()=>document.documentElement.lang==='en')
+  await go('home')
+  await marker('topic-vision').waitFor()
+  await shot('english')
+} catch(err){
+  await shot('failed').catch(()=>{})
+  throw err
+} finally {
+  await close()
+  console.log('Observed',errors)
+}
+assert.deepEqual(errors,[])

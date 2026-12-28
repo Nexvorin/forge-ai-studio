@@ -1,0 +1,16 @@
+{
+  "Автоподписи": "Auto-caption",
+  "Подписи с помощью BLIP": "Generate captions with BLIP",
+  "Создать новую версию": "Create new version",
+  "Изображений в наборе —": "Images in the dataset —",
+  ". Модель обработает их по одному на CPU. Исходная версия и теги сохранятся.": ". The model will process one image at a time on the CPU. The original version and tags are preserved.",
+  "Папка локальной модели BLIP": "Local BLIP model folder",
+  "Нужны config.json, model.safetensors и словарь WordPiece в vocab.txt или tokenizer.json. Модель не скачивается, фотографии остаются на компьютере.": "This requires config.json, model.safetensors and a WordPiece vocabulary in vocab.txt or tokenizer.json. The model stays offline and photos stay on this computer.",
+  "Какие подписи создать": "Caption scope",
+  "Только для фото без подписи": "Only images without captions",
+  "Заменить все подписи в новой версии": "Replace all captions in the new version",
+  "Длина подписи": "Caption length",
+  "Максимальное число токенов от 1 до 64.": "Maximum number of tokens from 1 to 64.",
+  "Потоки CPU": "CPU threads",
+  "Язык и точность зависят от модели. Проверьте каждую подпись в редакторе и исправьте ошибки до обучения.": "Language and accuracy depend on the model. Review each caption in the editor and correct mistakes before training."
+}

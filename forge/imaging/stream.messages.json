@@ -1,0 +1,10 @@
+{
+  "Поиск изображений": "Finding images",
+  "Разделение выборки": "Splitting data",
+  "Превышено выбранное число изображений. Увеличьте лимит или выберите меньшую папку.": "The folder contains more images than allowed. Increase the import limit or select a smaller folder.",
+  "Оставьте до 24 тегов на изображение.": "Keep up to 24 tags per image.",
+  "Слишком много объектов. Разделите дерево папок на части.": "Too many files and folders. Import smaller subfolders separately.",
+  "Слишком глубокое дерево папок. Выберите вложенную папку.": "This folder tree is too deep. Select a subfolder.",
+  "В папке изображений обнаружена ссылка. Выберите папку без ссылок.": "The image folder contains a link. Choose a folder without links.",
+  "Выберите от 1 до 50 000 файлов или папок.": "Select 1 to 50,000 files or directories."
+}

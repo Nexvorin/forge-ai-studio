@@ -1,0 +1,16 @@
+{
+  "name": "forge-ai-studio",
+  "productName": "Forge AI Studio",
+  "private": true,
+  "version": "0.3.0",
+  "main": "main.cjs",
+  "description": "Forge AI Studio Reforge · Local AI studio",
+  "author": "Forge AI Studio",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "@electron/asar": "4.3.4",
+    "sharp": "0.35.6"
+  }
+}

@@ -1,0 +1,14 @@
+{
+    "Проверка доступна после завершения или паузы активных задач.": "Pause or finish running jobs before starting the check.",
+    "Видеокарта недоступна для проверки. Выберите CPU или другую карту.": "This GPU is unavailable for testing. Choose the CPU or another GPU.",
+    "Не удалось проверить датчики и идентификатор видеокарты.": "Could not verify the GPU identity and sensor readings.",
+    "Видеокарта занята или нагрелась. Повторите проверку позже.": "The GPU is busy or too warm. Try again later.",
+    "Для проверки оставьте свободными 2 ГиБ ОЗУ и, для CUDA, 1 ГиБ видеопамяти.": "The check requires 2 GiB of free RAM and, for CUDA, 1 GiB of free VRAM.",
+    "Не удалось запустить проверку в текущей среде PyTorch.": "The current PyTorch environment could not run the test.",
+    "Обнаружена другая видеокарта. Обновите показания и повторите проверку.": "The GPU changed. Refresh the readings and repeat the check.",
+    "Проверка не уложилась в 30 секунд. Процесс проверки остановлен.": "The check exceeded 30 seconds. Its process was stopped.",
+    "Выберите CPU или доступную видеокарту.": "Select the CPU or an available GPU.",
+    "Видеокарта скрыта для этого запуска CUDA.": "This GPU is hidden from the current CUDA session.",
+    "Не удалось однозначно определить порядок устройств CUDA. Доступно обучение на CPU.": "The CUDA device order is unclear. CPU training is available.",
+    "Разделы MIG не поддерживаются. Выберите целую видеокарту или CPU.": "MIG partitions are unsupported. Choose a full GPU or the CPU."
+}

@@ -1,0 +1,13 @@
+{
+  "Файлы энкодера изменились. Обновите предварительную проверку и выберите модель ещё раз.": "The encoder files have changed. Refresh the estimate and select the model again.",
+  "Выберите локальный текстовый CLIP, T5 Encoder или BERT с config.json и model.safetensors.": "Select a local CLIP text tower, T5 encoder or BERT directory with config.json and model.safetensors.",
+  "Проверьте конфигурацию текстового энкодера и совместимость его слоёв.": "Check the text encoder configuration and layer compatibility.",
+  "Токенизатор несовместим с выбранным энкодером. Проверьте словарь, тип и специальные токены.": "Tokenizer incompatible with the selected encoder. Check its vocabulary, type and special tokens.",
+  "Веса текстового энкодера повреждены или не соответствуют указанной архитектуре.": "The text encoder weights are damaged or do not match the specified architecture.",
+  "Нужна полная версия языковой модели Forge без квантования. Для LoRA сначала экспортируйте объединённую модель.": "Choose an unquantized Forge language model. For LoRA, export a merged model first.",
+  "Недостаточно места для копии энкодера или оперативной памяти для безопасной проверки.": "There is insufficient space for an encoder copy or insufficient RAM to verify it safely.",
+  "Копирование энкодера": "Copying the encoder",
+  "Проверка текстового энкодера": "Checking the text encoder",
+  "Проверка словаря и весов": "Checking vocabulary and weights",
+  "Текстовые энкодеры": "Text encoders"
+}

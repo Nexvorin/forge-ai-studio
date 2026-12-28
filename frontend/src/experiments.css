@@ -1,0 +1,8 @@
+.parameter-table { min-width: 530px; }
+.parameter-table :is(th,td) { max-width: 230px; white-space: normal; vertical-align: top; }
+.parameter-table .changed { color: var(--accent); background: #1e2b40; }
+.paired-results > .stack + .stack { border-inline-start: 1px solid var(--line); padding-inline-start: 16px; }
+@container page (max-width: 990px) {
+  .paired-results { grid-template-columns: minmax(0,1fr); }
+  .paired-results > .stack + .stack { border-inline-start: 0; border-top: 1px solid var(--line); padding-inline-start: 0; padding-top: 16px; }
+}

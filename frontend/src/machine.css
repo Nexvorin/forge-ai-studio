@@ -1,0 +1,15 @@
+.machine-advice { padding:var(--space); display:grid; gap:16px; background:var(--rail); border:1px solid var(--line); border-radius:10px; }
+.machine-spec, .machine-offer { display:flex; gap:12px; align-items:center; }
+.machine-offer { border-top:1px solid var(--line); padding-top:14px; justify-content:space-between; }
+.machine-spec svg.lucide { width:24px; height:24px; color:var(--accent); }
+.machine-spec small { display:block; margin-top:5px; }
+.machine-advice p { color:var(--secondary); margin-top:4px; font-size:.94rem; max-width:88ch; }
+.machine-advice .btn { flex:none; }
+.capacity { display:grid; gap:10px; font-size:.93rem; }
+.capacity-line { display:grid; gap:6px; color:var(--secondary); }
+.capacity-line b { font-weight:550; color:var(--text); }
+.capacity-line b.warning { color:var(--warn); }
+.capacity-line .meter.capacity-over > div { background:var(--warn); }
+@container page (max-width:600px) {
+  .machine-offer { align-items:stretch; flex-direction:column; }
+}

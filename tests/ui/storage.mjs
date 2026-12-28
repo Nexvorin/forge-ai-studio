@@ -1,0 +1,55 @@
+import {session} from './session.mjs'
+import {dirname,join} from 'node:path'
+import {stat} from 'node:fs/promises'
+import assert from 'node:assert/strict'
+
+await session('storage',async({open,button,main,input,dialog,shot,stamp,base,size,api})=>{
+  const root=join(base,'library')
+  assert.equal((await api('state')).root,root)
+  const fixture=await api('suite',{name:'Временная проверка удаления',cases:[{prompt:'Задача для теста'}]})
+  const keep=await api('suite',{name:'Сохраняемый пример',cases:[{prompt:'Вторая задача'}]})
+  const item=join(root,'suites',fixture.id,'suite.json')
+  assert.ok((await stat(item)).isFile())
+  await open('Хранилище')
+  await main.getByRole('heading',{name:root}).waitFor()
+  await main.locator('.storage-rows button').first().waitFor()
+  await shot('storage')
+  const search=input('Поиск по имени')
+  await search.fill('Временная проверка удаления')
+  const box=main.getByLabel('Выбрать Временная проверка удаления').first()
+  await box.waitFor()
+  {
+    await box.check()
+    await main.getByRole('button',{name:/^Проверить удаление/}).click()
+    await dialog.waitFor()
+    assert.equal(await dialog.locator('.storage-files code').count(),1)
+    const file=await dialog.locator('.storage-files code').innerText()
+    assert.equal(file,item)
+    await shot('storage-confirm')
+    const remove=dialog.getByRole('button',{name:/^Удалить ·/})
+    assert.ok(await remove.isDisabled())
+    await dialog.getByLabel('Список проверен').check()
+    await remove.click()
+    await dialog.waitFor({state:'hidden'})
+    await main.getByText('Нет подходящих объектов',{exact:true}).waitFor()
+    assert.ok(!await stat(item).catch(()=>null))
+  }
+  await search.fill('')
+  await button('Перенести или скопировать').click()
+  const dest=join(dirname(root),'reviewed-copy-'+stamp)
+  await input('Новая папка библиотеки',dialog).fill(dest)
+  await input('После проверки открыть',dialog).uncheck()
+  await button('Проверить место и связи',dialog).click()
+  await input('Путь проверен',dialog).check()
+  await shot('storage-move')
+  await button('Сохранить копию',dialog).click()
+  await main.getByText('Копия сохранена',{exact:false}).waitFor()
+  await main.getByRole('heading',{name:root}).waitFor()
+  assert.ok((await stat(join(dest,'studio.sqlite3'))).isFile())
+  for(const copy of [root,dest]){
+    assert.ok((await stat(join(copy,'suites',keep.id,'suite.json'))).isFile())
+  }
+  await size(780,900,2)
+  await shot('storage-phone')
+  console.log('Verified a synthetic suite and library copy')
+})

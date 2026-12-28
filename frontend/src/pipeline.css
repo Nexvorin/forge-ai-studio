@@ -1,0 +1,13 @@
+.pipeline-sequence, .pipeline-steps { list-style: none; margin: 0; padding: 0; }
+.pipeline-sequence, .pipeline-sequence li { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.pipeline-sequence { color: var(--accent); font-weight: 500; }
+.pipeline-sequence svg { color: var(--muted); }
+.pipeline-steps li { display: flex; align-items: center; gap: 10px; padding: 11px 0; border-bottom: 1px solid var(--line); }
+.pipeline-steps .grow { min-width: 0; display: grid; gap: 3px; }
+.pipeline-steps .step-number { display: grid; width: 24px; flex-shrink: 0; place-items: center; color: var(--muted); }
+.pipeline-steps .step-number svg { color: var(--ok); }
+@media (max-width: 600px) {
+  .pipeline-steps li { flex-wrap: wrap; }
+  .pipeline-steps .grow { flex-basis: calc(100% - 50px); }
+  .pipeline-steps :is(.status, li > small) { margin-left: 34px; }
+}

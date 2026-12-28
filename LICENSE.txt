@@ -1,4 +1,4 @@
-Forge AI Studio 0.2.0 Public Beta
+Forge AI Studio 0.3.0 Reforge
 Copyright © 2026 Forge AI Studio contributors
 
 Бесплатная лицензия на приложение
@@ -9,7 +9,7 @@ Copyright © 2026 Forge AI Studio contributors
 
 Примеры routes-ru.jsonl и routes-en.jsonl разрешено копировать, изменять и использовать для обучения и распространения без платы. Права на ваши материалы и результаты остаются у соответствующих правообладателей. Перед загрузкой, обучением и публикацией проверяйте условия источников, моделей и датасетов.
 
-Бета предоставляется как есть. Насколько допускает применимое право, гарантии и ответственность за ущерб исключаются. Храните резервные копии. Условия будущих версий не изменяют это разрешение для версии 0.2.0.
+Программа предоставляется как есть. Насколько допускает применимое право, гарантии и ответственность за ущерб исключаются. Храните резервные копии. Условия будущих версий не изменяют это разрешение для версии 0.3.0.
 
 Free binary license
 
@@ -19,13 +19,13 @@ No rights are granted to the application source, trademarks or distribution of m
 
 You may copy, modify, train on and redistribute the examples routes-ru.jsonl and routes-en.jsonl at no charge. The respective owners retain rights to your materials and outputs. Check model, dataset and source terms before downloading, training or publishing.
 
-This beta is provided as is. All warranties and liability for damages are disclaimed to the extent permitted by law. Keep backups. Terms for future versions do not change this permission for 0.2.0.
+This application is provided as is. All warranties and liability for damages are disclaimed to the extent permitted by law. Keep backups. Terms for future versions do not change this permission for 0.3.0.
 
 Отдельная установка компонентов / Separate component installation
 
-Для установки требуется загрузка Electron, PyTorch, NumPy, PyArrow и SentencePiece с GitHub, PyTorch и PyPI либо локальные оригинальные архивы. Их лицензии применяются отдельно. FFmpeg в составе Electron доступен на условиях LGPL 2.1 или более поздней версии, включая право на замену и отладку изменений. При выборе CUDA ознакомьтесь с условиями NVIDIA.
+Для установки требуется загрузка Electron, PyTorch, NumPy, PyArrow, Pillow и SentencePiece с GitHub, PyTorch и PyPI либо локальные оригинальные архивы. Их лицензии применяются отдельно. FFmpeg в составе Electron доступен на условиях LGPL 2.1 или более поздней версии, включая право на замену и отладку изменений. При выборе CUDA ознакомьтесь с условиями NVIDIA.
 
-Setup uses separate upstream downloads from GitHub, PyTorch and PyPI or the original local archives. Electron, PyTorch, NumPy, PyArrow and SentencePiece retain their own terms. FFmpeg in Electron is covered by LGPL 2.1 or later. Modification, replacement and reverse engineering to debug changes are allowed. Review NVIDIA terms before selecting CUDA.
+Setup uses separate upstream downloads from GitHub, PyTorch and PyPI or the original local archives. Electron, PyTorch, NumPy, PyArrow, Pillow and SentencePiece retain their own terms. FFmpeg in Electron is covered by LGPL 2.1 or later. Modification, replacement and reverse engineering to debug changes are allowed. Review NVIDIA terms before selecting CUDA.
 
 https://github.com/electron/electron/releases/tag/v45.8.2
 https://ffmpeg.org/legal.html

@@ -1,0 +1,8 @@
+.timeline { display: flex; align-items: stretch; overflow-x: auto; padding: 4px; gap: 2px; }
+.timeline button { text-align: left; display: grid; gap: 3px; min-width: 130px; flex: 1; padding: 12px 14px; border-radius: 7px; }
+.timeline button:hover { background: var(--raised); }
+.timeline button[aria-pressed=true] { color: var(--accent); background: var(--accent-tint); }
+.timeline button::before { content: ""; display:block; width: 100%; border-top: 2px solid var(--control); margin-bottom: 6px; }
+.timeline button[aria-pressed=true]::before { border-color: var(--accent); }
+.evolution-response { flex: 1; min-height: 100px; max-height: 420px; overflow: auto; white-space: pre-wrap; line-height: 1.7; font-size: 1.07rem; }
+.prompt-title { font-size: 1.32rem; font-weight: 480; max-width: 65ch; }

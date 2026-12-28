@@ -1,0 +1,82 @@
+import assert from 'node:assert/strict'
+import { session, exampleRun } from './session.mjs'
+
+// All views share the same short test run in an isolated library.
+await session('navigation', async ({page,main,button,heading,open,shot,dialog,marker,size,api,stamp})=>{
+  await exampleRun({api,stamp})
+  const panels=async name=>{
+    for(const width of [1440,390]){
+      await size(width===390?780:1440,960,width===390?2:1)
+      await main.evaluate(el=>el.scrollTo(0,0))
+      await shot('studio-'+name+'-'+width)
+    }
+    await size(1440,960)
+  }
+  const commands=async name=>{
+    await page.keyboard.press('Control+k')
+    await dialog.locator('input').fill(name)
+    await dialog.getByRole('option').filter({hasText:name}).filter({hasText:'Раздел'}).first().click()
+    await heading(name).waitFor()
+  }
+  await marker('topic-language').click()
+  const group=page.locator('.text-more')
+  const before=await group.getAttribute('aria-expanded')
+  await group.click()
+  assert.notEqual(await group.getAttribute('aria-expanded'),before)
+  await group.click()
+  assert.equal(await group.getAttribute('aria-expanded'),before)
+  await open('Обучение')
+  await main.locator('.validation-summary').waitFor()
+  await page.keyboard.press('F1')
+  await dialog.locator('.guide-keys').waitFor()
+  await panels('guide')
+  await page.keyboard.press('Escape')
+  await button('Назад',page).click()
+  await heading('Языковые модели').waitFor()
+  await button('Вперёд',page).click()
+  await heading('Обучение').waitFor()
+  await open('Дистилляция')
+  await main.locator('#program-required').waitFor()
+  assert.ok(await button('Сохранить программу').first().isDisabled())
+  await button('Подтвердите условия использования на вкладке «Обзор»').click()
+  assert.equal(await main.locator('.distill-confirm input').isChecked(),false)
+  await page.locator('.distill-confirm input:focus').waitFor()
+  const nav=main.locator('.ds-nav')
+  for (const [name,id] of [['Учителя','teachers'],['Ученики','students'],['Программа','curriculum'],['Настройки','options'],['История','history']]){
+    await button(name,nav).click()
+    await panels(id)
+  }
+  await open('Тестирование')
+  for(const [name,id] of [['Автотесты','suite'],['Лаборатория','lab'],['Логиты','logits']]){
+    await button(name).click()
+    await panels(id)
+  }
+  await commands('Настройки')
+  await button('Ресурсы').click()
+  await button('Выбрать CPU').click()
+  assert.equal(await main.getByLabel('Устройство').first().inputValue(),'cpu')
+  if(await button('Отменить правки').isVisible())await button('Отменить правки').click()
+  await button('Локальный сервер').click()
+  await panels('endpoint')
+  await button('Диагностика').click()
+  await main.locator('.loading').waitFor({state:'hidden'})
+  await panels('diagnostics')
+  await commands('Создание модели')
+  await button('Эксперт').click()
+  await main.locator('.parameter-count').waitFor()
+  await panels('expert')
+  await button('Исследование').click()
+  await button('Конфигурация JSON').click()
+  await panels('json')
+  await page.keyboard.press('Escape')
+  await open('Очередь задач')
+  await button('Цепочки').click()
+  await panels('chains')
+  await open('Оборудование')
+  await size(780,900,2)
+  const costs=page.getByRole('region',{name:'Измерения по периодам'})
+  await costs.getByText('Сегодня').waitFor()
+  await costs.scrollIntoViewIfNeeded()
+  assert.ok(await costs.evaluate(el=>el.scrollWidth<=el.clientWidth+1))
+  await shot('studio-expenses')
+})

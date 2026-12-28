@@ -1,0 +1,150 @@
+{
+  "architecture": "DiT",
+  "objective": "flow",
+  "resolution": 16,
+  "seed": 15,
+  "guidance": 3.0,
+  "algorithm": "euler",
+  "sampling_steps": 16,
+  "classes": [
+    "red square",
+    "red triangle",
+    "blue square",
+    "blue triangle"
+  ],
+  "runs": [
+    {
+      "id": "1ec5326dcf3f405b97cf651e10ec90e8",
+      "kind": "import",
+      "item": "8385b0d401e84877ae71bd252b7ab272",
+      "elapsed": 0.5470000000059372,
+      "loss": null,
+      "steps": null
+    },
+    {
+      "id": "71b7b934746d4ee6b5f3db83e2e77424",
+      "kind": "import",
+      "item": "fdfdb5234be545fc9793193d3e1402ba",
+      "elapsed": 0.42199999999138527,
+      "loss": null,
+      "steps": null
+    },
+    {
+      "id": "9535814dbe13435caf0fda85dc0d4511",
+      "kind": "train",
+      "item": "c0468704fdb94b7d871b90e2ea5d1809",
+      "elapsed": 6.73399999999674,
+      "loss": 0.13126827776432037,
+      "steps": 480
+    },
+    {
+      "id": "b5397afd6a4e45b09fd6857f3ef43c77",
+      "kind": "train",
+      "item": "9072e449e2c24e3bbc71ddaa061b6dac",
+      "elapsed": 3.797000000005937,
+      "loss": 0.18249981105327606,
+      "steps": 300
+    },
+    {
+      "id": "04e0cc40fe334aeda4473b6ec1cefb3b",
+      "kind": "export",
+      "item": "8c0ff97d50b14cd793818227e1d85ffb",
+      "elapsed": 0.04700000000593718,
+      "loss": null,
+      "steps": null
+    },
+    {
+      "id": "5b4bae959577460f9f95a46d96d139dc",
+      "kind": "import",
+      "item": "db4803e6daa14b988dce595389818bd2",
+      "elapsed": 0.046000000002095476,
+      "loss": null,
+      "steps": null
+    }
+  ],
+  "source_sha256": "4aecff52a7b753255f454d0af124e4585e1d569d5394dc088696c4de802ebd94",
+  "unconditional_parameters": 76380,
+  "max_difference_at_attachment": 0.0,
+  "training": {
+    "components": {
+      "backbone": {
+        "total": 76380,
+        "trainable": 0
+      },
+      "text": {
+        "total": 21024,
+        "trainable": 0
+      },
+      "bridge": {
+        "total": 21280,
+        "trainable": 21280
+      },
+      "vae": {
+        "total": 0,
+        "trainable": 0
+      }
+    },
+    "frozen_before": "b123700a382b12947849303b9c3f8de56d9f42d1b4c4133d3eec519b76386416",
+    "parent_hash": "4aecff52a7b753255f454d0af124e4585e1d569d5394dc088696c4de802ebd94",
+    "conditioning": true,
+    "objective": "flow",
+    "frozen_after": "b123700a382b12947849303b9c3f8de56d9f42d1b4c4133d3eec519b76386416"
+  },
+  "adapted_parameters": 118684,
+  "adapted_sha256": "b5ba768c1d523464ff4862bc45e8bb5645a9a5b57c3f53c428c12c715554872f",
+  "frozen_tensors": 45,
+  "device": "cpu",
+  "threads": 2,
+  "torch": "2.16.0+cu132",
+  "precision": "fp32",
+  "configuration": {
+    "architecture": "forge-dit-v1",
+    "width": 16,
+    "height": 16,
+    "hidden": 48,
+    "objective": "flow",
+    "depth": 2,
+    "levels": 2,
+    "heads": 4,
+    "patch": 2,
+    "mlp_ratio": 2,
+    "text_encoder": "transformer",
+    "text_width": 32,
+    "text_heads": 4,
+    "text_depth": 1,
+    "context": 32,
+    "bridge": "tokens",
+    "bridge_width": 64,
+    "bridge_grid": 8,
+    "encoder": null,
+    "vae": false,
+    "latent_channels": 4,
+    "vae_width": 16,
+    "vae_levels": 2,
+    "vae_depth": 1,
+    "cross_heads": 4,
+    "cross_full": true
+  },
+  "examples": 16,
+  "optimizer": "adamw",
+  "schedule": "cosine",
+  "learning_rates": [
+    0.003,
+    0.004
+  ],
+  "batch": 8,
+  "caption_dropout": 0.1,
+  "pairs": 80,
+  "before": {
+    "color": 40,
+    "shape": 38,
+    "both": 19,
+    "mean_iou": 0.5823013630704088
+  },
+  "after": {
+    "color": 80,
+    "shape": 80,
+    "both": 80,
+    "mean_iou": 0.7035713404361293
+  }
+}

@@ -1,0 +1,22 @@
+.network-scroll { overflow: auto; background-color: var(--input); background-image: radial-gradient(#39445a88 .8px,transparent .9px); background-size: 14px 14px; cursor: grab; border-radius: 8px; touch-action: pan-x; }
+.network-scroll:active { cursor: grabbing; }
+.network-sequence, .network-stage { display: flex; gap: 10px; align-items: center; }
+.network-sequence { width: max-content; padding: 21px 16px; }
+.network-stage > svg { color: var(--muted); }
+.network-stage button { display: grid; justify-items:center; gap: 4px; font-weight: 500; border: 1px solid var(--control); background: var(--panel); min-width: 120px; border-radius: 7px; padding: 12px; }
+.network-stage svg.operator { width: 46px; height: 28px; color: var(--accent); margin-bottom: 6px; }
+.network-stage button[aria-pressed=true] .operator { color: #cfebff; }
+.network-jump { display: flex; gap: 4px; align-items: center; margin-block: -10px; }
+.network-jump > button:not(.btn) { display:flex; align-items:center; flex:1; height:28px; min-width:4px; }
+.network-jump > button:not(.btn)::before { content:""; flex:1; height:4px; border-radius:2px; background:var(--control); }
+.network-jump > button[aria-pressed=true]::before, .network-jump > button:hover:not(.btn)::before { background:var(--accent); }
+.network-stage button[aria-pressed=true] { background: var(--accent-tint); border-color: var(--accent); }
+.network-stage button[aria-pressed=true] small { color: #bdd9ff; }
+.network-stage button:hover { border-color: var(--accent); }
+.network-stage small { font-weight: 400; }
+.network-detail { display: grid; grid-template-columns: minmax(0, 1fr) minmax(175px, 33%); gap: 16px; }
+.network-detail code { color: var(--accent); }
+.network-detail p { font-size: .95rem; }
+@container page (max-width: 680px) {
+ .network-detail { grid-template-columns: minmax(0, 1fr); }
+}

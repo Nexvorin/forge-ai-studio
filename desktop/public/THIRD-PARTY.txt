@@ -1,0 +1,70 @@
+Forge AI Studio 0.3.0 Reforge · Third-party software / Сторонние компоненты
+
+Оригиналы лицензий включены в установку. Права на эти компоненты определяют их авторы. Список ниже указывает пути относительно папки приложения.
+В FORGE-COMPONENTS.csv указаны версии, условия и контрольные суммы. В перечень входят и средства сборки, и отдельно получаемые файлы. Комплект Forge-0.3.0-FFmpeg-source.zip содержит соответствующие исходники FFmpeg и патчи. Он распространяется рядом с установщиком.
+Программа получает Electron, PyTorch, NumPy, PyArrow, Pillow и SentencePiece из исходных архивов. Для Electron и Chromium см. LICENSE и LICENSES.chromium.html, для NSIS — NSIS-COPYING.txt, для Python — resources/runtime/LICENSE.txt и FORGE-NOTICES.txt. Файлы лицензий пакетов Python находятся в resources/runtime/Lib/site-packages. Уведомления интерфейса и шрифтов находятся в resources/studio/frontend/dist/THIRD-PARTY.md.
+Для CUDA, cuDNN и cuSPARSELt действуют собственные условия NVIDIA. Эти компоненты устанавливаются только по выбору пользователя. Движок llama.cpp и исходники конвертера подключаются отдельно. Сведения о каждой составляющей и адреса источников приведены ниже.
+
+The following notices supplement the original licenses in the installation directory.
+FORGE-COMPONENTS.csv lists versions, terms and integrity references, including build tools and separate downloads. The companion Forge-0.3.0-FFmpeg-source.zip provides corresponding FFmpeg source and patches.
+
+Setup obtains Electron (including Chromium, Node and FFmpeg), PyTorch, NumPy, PyArrow, Pillow and SentencePiece directly from upstream. The installer does not embed these distributions. See resources/studio/upstream.json for pinned archives. Additional licenses in FORGE-NOTICES.txt.
+
+Desktop
+Electron 45.8.2 (MIT) — LICENSE and LICENSES.chromium.html, including Chromium and Node components.
+Setup configures the newly extracted Electron copy with the V1 fuse options for this application. It disables RunAsNode, NodeOptions, main-process CLI inspection and extra file protocol privileges. Application loading is restricted to app.asar. The original source archive stays unchanged.
+https://github.com/electron/electron/releases/tag/v45.8.2
+NSIS 3.13 — NSIS-COPYING.txt. The installer uses zlib compression.
+React, Lucide, Markdown, KaTeX, Golos Text, JetBrains Mono and UI dependencies — resources/studio/frontend/dist/THIRD-PARTY.md.
+Код KaTeX распространяется по MIT. Шрифты KaTeX имеют отдельную лицензию SIL Open Font License 1.1. Полный текст OFL находится в указанном выше файле, зарезервированные названия приведены ниже.
+KaTeX code is MIT-licensed. The KaTeX fonts are separately licensed under the SIL Open Font License 1.1. See the file above for the full OFL text and the list below for Reserved Font Names.
+Copyright (c) 2009-2010 Design Science, Inc. (www.mathjax.org)
+Copyright (c) 2014-2018 Khan Academy (www.khanacademy.org)
+Reserved Font Names: KaTeX_AMS, KaTeX_Caligraphic, KaTeX_Fraktur, KaTeX_Main, KaTeX_Math, KaTeX_SansSerif, KaTeX_Script, KaTeX_Size1, KaTeX_Size2, KaTeX_Size3, KaTeX_Size4, KaTeX_Typewriter.
+https://openfontlicense.org/open-font-license-official-text/
+
+Python
+CPython 3.12.16 Windows x64, packaged from Astral python-build-standalone, standard library repacked in ZIP, developer tools and GUI omitted — resources/runtime/LICENSE.txt
+https://www.python.org/downloads/release/python-31216/
+https://github.com/astral-sh/python-build-standalone/releases/tag/20261215
+The Microsoft Visual C++ Redistributable x64 is a prerequisite. It is not downloaded or installed by Forge. https://aka.ms/vc14/vc_redist.x64.exe
+Runtime versions — resources/studio/requirements.lock
+Exact wheel filenames and SHA-256 — resources/studio/cpu.json
+Package notices — resources/runtime/Lib/site-packages/*.dist-info, including licenses, LICENSE, NOTICE and METADATA. Runtime files are extracted from pinned wheels. The installer omits console launchers, build headers, tests, startup hooks and the unused Pillow ImageMath module.
+The reduced PyArrow runtime omits network filesystem and Flight binaries. The installation also excludes Transformers testing utilities. Original wheel hashes cover upstream downloads before these exclusions.
+Pillow 13.0.0 (MIT-CMU) — see pillow-13.0.0.dist-info/licenses and https://github.com/python-pillow/Pillow/blob/13.0.0/LICENSE. All original package notices remain applicable.
+The reduced Pillow installation retains the original licensing notices, the core _imaging extension and _webp. Other native Pillow extensions, including ImageMath, font rendering, Tk, CMS, morphology and AVIF, are omitted. See the bundled license for third-party terms including libjpeg-turbo, OpenJPEG, libtiff, zlib-ng and libwebp.
+This software is based in part on the work of the Independent JPEG Group.
+https://github.com/libjpeg-turbo/libjpeg-turbo/blob/main/LICENSE.md
+PyTorch — see torch-*.dist-info/licenses including third-party notices.
+NumPy — see numpy-*.dist-info/licenses and bundled binary notices.
+NVIDIA Management Library Python bindings — see copyright and BSD conditions in pynvml.py.
+Hugging Face kernels, tokenizers and Google SentencePiece use Apache License 2.0. Full text in resources/runtime/Lib/site-packages/accelerate-1.16.0.dist-info/licenses/LICENSE.
+https://github.com/huggingface/kernels
+https://github.com/huggingface/tokenizers
+https://github.com/google/sentencepiece
+certifi and tqdm contain MPL 2.0 material. Corresponding source is included in the certifi and tqdm package directories. Original releases and license texts can also be obtained at https://pypi.org/project/certifi/2026.11.20/ and https://pypi.org/project/tqdm/4.70.2/ and https://www.mozilla.org/MPL/2.0/.
+English service message drafts were adapted using Helsinki-NLP opus-mt-ru-en (OPUS-MT, CC BY 4.0). https://huggingface.co/Helsinki-NLP/opus-mt-ru-en and https://creativecommons.org/licenses/by/4.0/. Translation model weights are excluded.
+
+FFmpeg is a separate library covered by LGPL 2.1 or later. Modifications for personal use and reverse engineering to debug those modifications are permitted. https://ffmpeg.org/legal.html
+
+Optional downloads
+GGUF support may use the separately provisioned llama.cpp CPU x64 archive b13743 (MIT and LLVM OpenMP notices) and a separate converter source tree (MIT, commit 4e7481175cbd4759df8bee2f1c1a0073effbebd7). These optional files are outside the installer. See https://github.com/ggml-org/llama.cpp/releases/tag/b13743 and https://github.com/ggml-org/llama.cpp/blob/b13743/LICENSE.
+The optional CUDA component uses local originals or downloads wheels from PyTorch and PyPI only on selection. See resources/studio/cuda.json for exact URLs, sizes and SHA-256. NVIDIA terms and PyTorch licenses apply independently. Review https://docs.nvidia.com/cuda/eula/ and https://docs.nvidia.com/deeplearning/cudnn/backend/latest/reference/eula.html before choosing CUDA. Optional third-party servers, weights and external datasets are supplied by their respective providers.
+NVIDIA cuSPARSELt terms — https://docs.nvidia.com/cuda/cusparselt/license.html
+
+Tutorial photographs / Учебные фотографии
+The 48 Wikimedia Commons thumbnails in resources/studio/examples/pets are attributed in sources.json. Their stated license is CC0 1.0. See LICENSE.md for changes and limitations.
+Все 48 миниатюр с Wikimedia Commons сопровождаются списком авторов и источников в resources/studio/examples/pets/sources.json. Указанная лицензия — CC0 1.0. Изменения и ограничения описаны в LICENSE.md.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Interface illustrations / Иллюстрации интерфейса
+The project artwork alpine.webp, fox.webp and parcel.jpg was generated with ImageGen. See docs/ARTWORK.md in the source kit for descriptions.
+Декоративные изображения alpine.webp, fox.webp и parcel.jpg созданы для проекта с помощью ImageGen. Описания доступны в файле docs/ARTWORK.md комплекта исходников.
+
+Optional Python exercises / Дополнительная проверка учебных функций Python
+Wasmtime 51.0.0 and the unofficial CPython WASI build are separate, user-supplied components.
+Wasmtime 51.0.0 и неофициальная сборка CPython для WASI не входят в комплект. Устанавливаются по выбору пользователя.
+Wasmtime — Apache-2.0 WITH LLVM-exception, https://pypi.org/project/wasmtime/51.0.0/
+CPython 3.15.3 — PSF-2.0 and third-party notices, https://docs.python.org/3.15/license.html
+WASI build — https://github.com/brettcannon/cpython-wasi-build/releases/tag/v3.15.3

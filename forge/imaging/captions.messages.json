@@ -1,0 +1,10 @@
+{
+  "Нужна локальная модель BLIP для подписей с архитектурой BlipForConditionalGeneration.": "Choose a local BLIP image captioning model with the BlipForConditionalGeneration architecture.",
+  "Проверьте папку BLIP. Нужны config.json, model.safetensors и словарь WordPiece.": "Check your BLIP folder. It must include config.json, model.safetensors and a WordPiece vocabulary.",
+  "Словарь не подходит к BLIP. Проверьте vocab.txt или tokenizer.json формата WordPiece.": "The vocabulary is incompatible with BLIP. Check vocab.txt or the WordPiece tokenizer.json.",
+  "Веса BLIP повреждены или несовместимы. Нужен один файл model.safetensors без квантования.": "The BLIP weights are damaged or incompatible. Use one unquantized model.safetensors file.",
+  "BLIP не вернула корректную подпись. Проверьте веса и словарь, затем повторите запуск.": "BLIP did not produce a valid caption. Check the weights and vocabulary, then retry.",
+  "Недостаточно оперативной памяти для BLIP. Освободите память или выберите меньшую модель.": "BLIP needs more RAM. Free memory or select a smaller model.",
+  "Загрузка локальной модели BLIP": "Loading the local BLIP model",
+  "В наборе нет изображений без подписей. Выберите замену в новой версии.": "All images already have captions. Choose to replace them in a new version."
+}

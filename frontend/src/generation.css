@@ -1,0 +1,8 @@
+.rating { display: inline-flex; gap: 1px; color: var(--muted); }
+.rating button { width: 26px; height: 30px; display: grid; place-items: center; }
+.rating button.marked { color: var(--warn); }
+.rating button.marked > svg { fill: currentColor; }
+.rating svg { width: 16px; height: 16px; }
+.answer-summary summary { color: var(--muted); font-size: .86rem; font-weight: 450; }
+.answer-summary .answer-stats { max-width: 350px; }
+.answer-stats { font-size: .9rem; }

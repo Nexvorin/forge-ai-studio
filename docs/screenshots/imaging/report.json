@@ -1,0 +1,109 @@
+{
+  "architecture": "DiT",
+  "objective": "flow",
+  "resolution": 16,
+  "seed": 15,
+  "guidance": 3.0,
+  "algorithm": "euler",
+  "sampling_steps": 16,
+  "classes": [
+    "red square",
+    "red triangle",
+    "blue square",
+    "blue triangle"
+  ],
+  "runs": [
+    {
+      "id": "36cb443ed6244de4ab491fd25f582167",
+      "kind": "import",
+      "item": "6ac81511ff8340cc9ca7576208816328",
+      "elapsed": 0.40600000000267755,
+      "loss": null,
+      "steps": null
+    },
+    {
+      "id": "0ec8e899bf8145d8aacc6915003acdb9",
+      "kind": "import",
+      "item": "fcd2fd8424bc4df0b279639409e57925",
+      "elapsed": 0.42199999999138527,
+      "loss": null,
+      "steps": null
+    },
+    {
+      "id": "05270c348cc742749650d677d0046b2d",
+      "kind": "train",
+      "item": "4f15c6beb2b6487da0a9067ad6a55402",
+      "elapsed": 6.812000000005355,
+      "loss": 0.13126827776432037,
+      "steps": 480
+    },
+    {
+      "id": "6fe755b1ebd84c14889ac9e0838df50e",
+      "kind": "train",
+      "item": "7e65a2b0bd594e729bc161a11553f976",
+      "elapsed": 3.672000000005937,
+      "loss": 0.17531900107860565,
+      "steps": 300
+    },
+    {
+      "id": "2e873a0a27124271a5817aa96cba36ae",
+      "kind": "export",
+      "item": "6c3860b03c2846cdbbc9ecad3ca37b57",
+      "elapsed": 0.04700000000593718,
+      "loss": null,
+      "steps": null
+    },
+    {
+      "id": "2cb79b299f014635a0a1cfd17ef00fdf",
+      "kind": "import",
+      "item": "5a78093d7eed46529b517ae24af2e624",
+      "elapsed": 0.04700000000593718,
+      "loss": null,
+      "steps": null
+    }
+  ],
+  "source_sha256": "4aecff52a7b753255f454d0af124e4585e1d569d5394dc088696c4de802ebd94",
+  "unconditional_parameters": 76380,
+  "max_difference_at_attachment": 0.0,
+  "training": {
+    "components": {
+      "backbone": {
+        "total": 76380,
+        "trainable": 0
+      },
+      "text": {
+        "total": 21024,
+        "trainable": 0
+      },
+      "bridge": {
+        "total": 61024,
+        "trainable": 61024
+      },
+      "vae": {
+        "total": 0,
+        "trainable": 0
+      }
+    },
+    "frozen_before": "b123700a382b12947849303b9c3f8de56d9f42d1b4c4133d3eec519b76386416",
+    "parent_hash": "4aecff52a7b753255f454d0af124e4585e1d569d5394dc088696c4de802ebd94",
+    "conditioning": true,
+    "objective": "flow",
+    "frozen_after": "b123700a382b12947849303b9c3f8de56d9f42d1b4c4133d3eec519b76386416"
+  },
+  "adapted_parameters": 158428,
+  "adapted_sha256": "ae3c05f99edb94bfb296794eeda87dc50f3faf7bac5745808dd9e34c84a8f5fe",
+  "frozen_tensors": 45,
+  "pairs": 80,
+  "before": {
+    "color": 40,
+    "shape": 38,
+    "both": 19,
+    "mean_iou": 0.5823013630704088
+  },
+  "after": {
+    "color": 80,
+    "shape": 80,
+    "both": 80,
+    "mean_iou": 0.7464412386878179
+  }
+}

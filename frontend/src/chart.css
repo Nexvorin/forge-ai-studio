@@ -1,0 +1,33 @@
+.signal { width: 100%; min-width: 0; container: signal / inline-size; }
+.signal-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+.signal-head > .row:first-child { gap: 6px 16px; }
+.signal-head > .row:first-child button { display: inline-flex; align-items: center; gap: 7px; color: var(--secondary); font-size: .88rem; min-height: 24px; }
+.signal-head > .row:first-child button:disabled { opacity: 1; cursor: default; }
+.signal-head > .row:first-child button[aria-pressed=false] { opacity: .6; text-decoration: line-through; }
+.signal-head > .row:first-child button:not(:disabled):hover { color: var(--text); }
+.signal-head i { display: inline-block; width: 12px; height: 3px; border-radius: 1px; }
+.signal .chart-actions { gap: 2px; }
+.signal-stats { display: grid; gap: 7px; margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line); }
+.signal-stats > div { display: grid; grid-template-columns: 1.3fr 1fr 1fr 1.35fr; gap: 6px 14px; font-size: .86rem; color: var(--muted); }
+.signal-stats b { font-weight: 500; color: var(--text); }
+.signal-stats > div > span { min-width: 0; overflow-wrap: anywhere; }
+@container signal (max-width: 520px) {
+  .signal-stats > div { grid-template-columns: 1fr 1fr; }
+}
+.chart-actions .toggle { margin-right: 12px; font-size: .86rem; }
+.chart-actions .toggle input { height: 14px; width: 14px; }
+.chart-actions svg.lucide { width: 15px; height: 15px; }
+.signal-plot { position: relative; min-height: 154px; }
+.signal-plot > svg { display: block; width: 100%; cursor: crosshair; user-select: none; touch-action: pan-y; overflow: visible; }
+.signal-plot > .zoomed { cursor: grab; }
+.signal-plot > .zoomed:active { cursor: grabbing; }
+.signal-plot text { font: 11px var(--mono); fill: var(--muted); }
+.signal figcaption { color: var(--muted); font-size: .82rem; gap: 4px 12px; margin-top: 8px; }
+.signal-tooltip { pointer-events: none; position: absolute; width: max-content; max-width: min(260px, 48%); top: 0; border: 1px solid var(--control); border-radius: 8px; padding: 9px 12px; font-size: .86rem; background: var(--input); box-shadow: 0 6px 30px #02040a50; }
+.signal-tooltip > div { display: flex; justify-content: space-between; gap: 12px; margin-top: 4px; }
+.signal-tooltip > div span:last-child { font-family: var(--mono); text-align: right; }
+@container signal (max-width: 490px) {
+  .signal-tooltip { inset: 0 auto auto 0 !important; max-width: 100%; }
+  .signal-head > .row:first-child { gap: 4px 10px; }
+  .signal-plot text { font-size: 10px; }
+}

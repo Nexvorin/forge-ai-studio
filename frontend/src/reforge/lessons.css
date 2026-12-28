@@ -1,0 +1,62 @@
+.lesson-workspace{display:grid;grid-template-columns:minmax(275px,.68fr) minmax(0,1.3fr);gap:var(--space);align-items:start}
+.lesson-list{display:grid;gap:4px;padding:14px}
+.lesson-list>.split{padding:5px 10px}
+.lesson-list progress{width:calc(100% - 20px);margin:0 10px 12px;border:0;border-radius:20px;overflow:hidden;height:7px}
+.lesson-list progress::-webkit-progress-bar{background:var(--track)}
+.lesson-list progress::-webkit-progress-value{background:var(--shine)}
+.lesson-item{display:flex;align-items:center;text-align:left;gap:14px;min-height:50px;border-radius:9px;padding:10px;font-size:1.04rem;line-height:1.29;color:var(--secondary)}
+.lesson-item:hover{background:var(--raised)}
+.lesson-item[aria-pressed=true]{background:var(--accent-tint);color:var(--text);font-weight:550}
+.lesson-item>span{display:grid;place-items:center;min-width:28px;height:28px;border-radius:50%;border:1px solid var(--control);font-size:.9rem}
+.lesson-item[aria-pressed=true]>span{background:var(--shine);color:white;border-color:#ac6fff}
+.lesson-item span svg{color:var(--ok);width:21px;height:21px}
+.lesson-description{display:flex;flex-direction:column;gap:9px;font-size:1.05rem}
+.lesson-description h2{font-size:clamp(1.33rem,1.74vw,2rem);margin-block:7px}
+.lesson-description h3{margin-top:7px}
+.lesson-description p,.lesson-description ol{color:var(--secondary)}
+.lesson-description ol{display:grid;gap:6px;margin:0;padding-inline-start:24px}
+.lesson-description li::marker{font-weight:660;color:var(--accent)}
+.lesson-art{position:relative;display:flex;align-items:center;gap:22px;border-radius:10px;background:radial-gradient(ellipse at 94% 170%,#d99cffbb,transparent 58%),linear-gradient(112deg,#302051 18%,#642e99 65%,#3f246c);padding:16px 25px;color:#faf6ff;overflow:hidden}
+.lesson-art::before,.lesson-art::after{content:'';position:absolute;border:1px solid #d5abfc88;width:55%;height:160%;border-radius:50%;right:-13%;top:-90%;box-shadow:0 0 0 12px #bb84ff15,0 0 0 22px #bb84ff18,0 0 0 34px #bb84ff12,0 0 0 48px #bb84ff10}
+.lesson-art::after{top:48%;right:5%;width:30%;transform:rotate(-30deg)}
+.lesson-art svg.lucide{width:50px;height:50px;stroke-width:1.4;color:#e3c9ff}
+.lesson-art span{font-size:1.35rem;font-weight:650}
+.lesson-tip{margin-block:8px;padding:14px 18px;border-radius:10px;background:var(--guide-fill);border:1px solid var(--guide-line)}
+.lesson-tip strong{color:var(--accent)}
+.lesson-tip p{margin-top:5px}
+.lesson-coach{order:1;flex:none;display:flex;flex-direction:column;gap:4px;padding:7px 16px 10px;background:var(--guide-fill);border-block:1px solid var(--guide-line);max-height:30dvh;overflow:auto}
+.workspace:has(.lesson-coach) main{order:2}
+.coach-row,.coach-step,.coach-title{display:flex;align-items:center;gap:10px}
+.coach-row>svg.lucide{width:23px;height:23px;color:var(--accent)}
+.coach-title{flex:1;flex-wrap:wrap;gap:2px 12px}
+.coach-title span{font-size:.92em;color:var(--accent)}
+.coach-row>.btn{padding:4px;min-height:27px;min-width:27px}
+.coach-step{flex-wrap:wrap;margin-left:33px;color:var(--secondary)}
+.coach-step p{max-width:100%}
+.coach-step p svg{vertical-align:middle;margin-right:8px;color:var(--ok)}
+.lesson-focus{outline:2px solid var(--accent)!important;outline-offset:3px;box-shadow:0 0 0 6px color-mix(in srgb,var(--accent) 15%,transparent)!important;scroll-margin-block:28px}
+@media(max-width:980px){
+  .lesson-workspace{grid-template-columns:1fr}
+  .lesson-list{max-height:295px;overflow:auto}
+}
+@media(max-width:670px){
+  .lesson-coach{font-size:.9rem;padding-inline:10px}
+  .coach-row{gap:4px}
+  .coach-step{margin-left:0}
+  .coach-row>svg{display:none}
+}
+@media(max-width:670px),(max-height:350px){
+  .lesson-coach .coach-row,.lesson-coach .coach-title,.lesson-coach .coach-title strong,
+  .lesson-coach .coach-step,.lesson-coach .coach-step>*{min-width:0;max-width:100%}
+  .lesson-coach .coach-row>.btn{flex:none}
+  .lesson-coach .coach-step>.row>.btn,.lesson-coach .coach-step>.btn{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+  .lesson-coach .coach-step p,.lesson-coach .coach-step span{overflow-wrap:anywhere}
+}
+@media(max-height:350px){
+  .lesson-coach{max-height:28dvh;padding:3px 8px;gap:1px;line-height:1.3}
+  .lesson-coach .coach-title{flex-wrap:nowrap;gap:4px}
+  .lesson-coach .coach-title strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .lesson-coach .coach-title span{flex:none;white-space:nowrap}
+  .coach-row>.btn{min-height:24px;min-width:24px;padding:2px}
+  .coach-row>.btn svg.lucide{width:16px;height:16px}
+}

@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict'
+import { session } from './text-fixtures.mjs'
+await session('sweep',async ({main,open,button,input,dialog,shot,stamp,state,sample}) => {
+  await open('Эксперименты')
+  await main.locator('.record-entry').filter({hasText:/Декодер \d{6,7}/}).first().click()
+  await button('Подбор параметров').click()
+  await input('Название серии',dialog).fill('Выбор темпа ' + stamp)
+  await input('Экспериментов',dialog).fill('2')
+  await input('Общий бюджет, мин',dialog).fill('1')
+  await input('Шагов на запуск',dialog).fill('8')
+  await shot('sweep')
+  await button('Поставить в очередь · 2',dialog).click()
+  await main.locator('table .status-completed').nth(1).waitFor({timeout:60000})
+  await main.getByText(/Среди завершённых запусков/).waitFor()
+  const jobs = (await state()).jobs.filter(j=>j.kind==='train' && j.id!==sample.job.id)
+  assert.equal(jobs.length,2)
+  assert.ok(jobs.every(j=>j.status==='completed' && j.device==='cpu' && j.result.step===8))
+  assert.ok(jobs.every(j=>Number.isFinite(j.result.metrics.loss)))
+  await shot('sweep-results')
+})

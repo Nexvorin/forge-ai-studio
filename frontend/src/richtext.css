@@ -1,0 +1,21 @@
+.rich-text { line-height: 1.72; min-width: 0; }
+.rich-text :is(ol,ul) { padding-inline-start: 1.55em; margin-block: .45em; }
+.rich-text :is(p,blockquote,hr,h3,h4,pre,.table-wrap,.code-example) { margin-block: .75em; }
+.rich-text > :first-child { margin-top: 0; }
+.rich-text > :last-child { margin-bottom: 0; }
+.rich-text h3 { font-size: 1.12rem; }
+.rich-text blockquote { margin-inline: 0; color: var(--secondary); border-inline-start: 2px solid var(--accent); padding-inline-start: 16px; }
+.rich-text pre { white-space: pre; line-height: 1.6; padding: 14px; background: var(--input); overflow-x: auto; }
+.rich-text :not(pre) > code { background-color: var(--raised); border-radius: 4px; padding: .08em .32em; }
+.rich-text .katex-display { max-width: 100%; overflow: auto; padding-block: .2em; }
+.rich-text .inline-link { color: var(--accent); }
+.rich-text .btn { min-height: 28px; padding: 4px 8px; font-size: .85rem; }
+.rich-text .code-example { background: var(--input); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.rich-text .code-example .split { border-bottom: 1px solid var(--line); padding: 6px 8px 6px 14px; }
+.rich-text .code-example pre { margin: 0; }
+.hljs-comment, .hljs-quote { color: #95a0b3; }
+.hljs-keyword, .hljs-meta, .hljs-selector-tag, .hljs-literal { color: #b9a4ff; }
+.hljs-string, .hljs-addition, .hljs-doctag, .hljs-regexp { color: var(--ok); }
+.hljs-name, .hljs-title, .hljs-type, .hljs-attribute { color: var(--accent); }
+.hljs-number, .hljs-built_in, .hljs-variable, .hljs-attr { color: var(--warn); }
+.hljs-deletion { color: var(--danger); }

@@ -1,0 +1,31 @@
+.storage-summary { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px }
+.storage-summary strong { display:block; font-size:1.36rem; font-weight:550; margin-top:3px }
+.storage-tools { display:grid; grid-template-columns:minmax(165px,.7fr) minmax(155px,1fr) auto auto; gap:12px; align-items:center }
+.storage-tools > * { min-width:0 }
+.storage-cols { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(300px,.9fr); gap:16px; align-items:start }
+.storage-cols > * { min-width:0 }
+.storage-rows > div, .storage-path, .storage-files > div { display:flex; align-items:center; gap:12px; padding:0 12px; border-radius:8px }
+.storage-rows > div > svg { color:var(--muted); width:16px }
+.storage-rows > div.picked { background:var(--accent-tint) }
+.storage-rows > div:not(.picked):hover { background:var(--raised) }
+.storage-rows button { display:flex; align-items:center; justify-content:space-between; width:100%; min-width:0; padding:10px 0; gap:12px; text-align:left }
+.storage-rows button > span:first-child,.storage-rows strong { min-width:0; display:block }
+.storage-rows button > span:last-child, .storage-files > div span { white-space:nowrap; font-size:.91rem }
+.storage-files { max-height:34vh; overflow:auto }
+.storage-files > div { justify-content:space-between; padding-block:8px; border-bottom:1px solid var(--line) }
+.storage-files code,.storage-path code { font-size:.84rem; min-width:0 }
+.storage-path { background:var(--input); justify-content:space-between; padding-block:8px }
+.storage-detail { position:sticky; top:10px }
+@media (max-width:1160px) {
+  .storage-tools { grid-template-columns:repeat(2,minmax(0,1fr)) }
+}
+@media (max-width:900px) {
+  .storage-cols { grid-template-columns:minmax(0,1fr) }
+  .storage-detail { grid-row:1 }
+  .storage-detail { position:static }
+  .storage-summary { grid-template-columns:repeat(2,minmax(0,1fr)) }
+}
+@media (max-width:520px) {
+  .storage-tools { grid-template-columns:minmax(0,1fr) }
+  .storage-rows > div { padding-inline:5px; gap:7px }
+}

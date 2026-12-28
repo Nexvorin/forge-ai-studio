@@ -1,0 +1,12 @@
+{
+  "Источники относятся к первой части ответа. При продолжении новый поиск не выполнялся.": "Sources refer to the first part of the answer. The continuation did not trigger a new search.",
+  "Совпадений в базе нет. Модель отвечала без материалов базы.": "No matches in the knowledge base. The model answered without retrieved material.",
+  "Часть фрагментов не совпала с документами. Обновите индекс базы.": "Some excerpts did not match their source documents. Rebuild the index.",
+  "Модель получила неполный запрос. Источники нельзя подтвердить.": "The prompt was truncated. Sources could not be verified.",
+  "Цитаты не поместились в контекст. Модель получила вопрос без материалов базы.": "No quotes fit in the context. The model received the question without retrieved material.",
+  "Цитаты сокращены. По ссылкам открываются полные документы.": "Quotes are shortened. Open the links to read the full documents.",
+  "Ранние реплики не вошли в запрос. Они сохранены в истории.": "Earlier messages were omitted from the prompt and remain in the chat history.",
+  "Для локального сервера объём запроса оценён по размеру текста в байтах.": "The prompt size for this local server is estimated from the text length in bytes.",
+  "Лимит ответа с учётом контекста ·": "Reply limit within this context ·",
+  "Короткий контекст ограничивает длину цитат и ответа. Задайте короткий вопрос.": "This small context limits quotes and the reply length. Keep your question short."
+}

@@ -1,0 +1,18 @@
+{
+  "Для GGUF нужен оригинальный архив llama.cpp b13743 для CPU в папке Runtimes/llama.cpp. Можно подключить уже работающий локальный сервер через API.": "GGUF requires the original llama.cpp b13743 CPU archive in Runtimes/llama.cpp. You can also connect to a running local API server.",
+  "Не удалось проверить компоненты llama.cpp. Запуск отменён. Сверьте SHA-256 исходного ZIP.": "Could not verify llama.cpp. Launch was cancelled. Check the original ZIP file's SHA-256.",
+  "В этой версии автозапуск Strata недоступен. Подключите уже работающий сервер через локальный API.": "This version cannot start Strata. Connect to a running server through the local API.",
+  "Проверенная сборка llama.cpp предназначена для Windows x64. Используйте локальный API.": "The pinned llama.cpp build requires Windows x64. Use the local API.",
+  "Для запуска llama.cpp нужно 128 МиБ свободного места в кэше.": "Free at least 128 MiB of cache space to run llama.cpp.",
+  "Не удалось проверить локальное соединение с llama.cpp.": "Could not verify the local connection to llama.cpp.",
+  "Процесс llama.cpp завершился при загрузке. Проверьте формат модели и память.": "llama.cpp stopped during startup. Check the model format and available memory.",
+  "Загруженная модель отличается от запрошенной.": "The loaded model differs from the requested model.",
+  "Истекло время ожидания загрузки локальной модели.": "The local model took too long to start.",
+  "Для связанного GGUF выберите CPU. Для ускорения доступен локальный сервер.": "Choose CPU for a linked GGUF. You can use a local server for acceleration.",
+  "Исходный GGUF изменился. Проверьте файл и подключите его заново.": "The GGUF file has changed. Check the file and link it again.",
+  "Недостаточно свободной RAM для GGUF на CPU. Выберите меньший файл или сервер.": "Insufficient free RAM for a CPU GGUF. Choose a smaller file or use a server.",
+  "Не удалось проверить исходные файлы конвертера GGUF. Проверьте архив и его SHA-256.": "Could not verify the GGUF converter source. Check the archive and its SHA-256.",
+  "Для экспорта GGUF нужен отдельный конвертер llama.cpp. См. инструкции по установке.": "GGUF export requires the separate llama.cpp converter. See the installation instructions.",
+  "Для конвертера GGUF нужна среда Forge в Windows.": "The GGUF converter requires a Forge runtime on Windows.",
+  "Нет проверенного архива конвертера для автономной установки.": "The verified converter archive for offline installation is missing."
+}

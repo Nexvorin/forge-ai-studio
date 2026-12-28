@@ -1,0 +1,44 @@
+.builder-architecture {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  align-self: end;
+  padding: 3px 0 3px 13px;
+  border-inline-start: 2px solid var(--accent);
+}
+.builder-architecture strong { font-size: 1.12rem; font-weight: 530; }
+.builder-plan { position: sticky; top: 14px; max-height: calc(100dvh - 94px); overflow-y: auto; overscroll-behavior: auto; padding-right: 3px; }
+.builder-buttons { display: grid; gap: 10px; position: sticky; bottom: 0; background: var(--bg); padding: 10px 3px 3px; }
+.builder-plan .panel + .builder-buttons { margin-top: -12px; }
+.builder-plan .btn { width: 100%; }
+.builder-plan .job-progress .btn { width: auto; }
+.plan-readings[aria-busy="true"] { opacity: .65; }
+.parameter-count { display: grid; line-height: 1.3; gap: 4px; }
+.parameter-count > span { font-size: .9rem; color: var(--muted); }
+.parameter-count strong { color: var(--accent); font-size: clamp(1.75rem, 2.6vw, 2.35rem); font-weight: 510; letter-spacing: -.04em; }
+.bench-result { padding-block: 10px; border-block: 1px solid var(--line); }
+.bench-result > .row { color: var(--ok); }
+.mixture-source { display: grid; gap: 7px; }
+.mixture-source:not(:first-of-type) { padding-block-start: 12px; border-top: 1px solid var(--line); }
+.mixture-source select, .mixture-source + .row select { width: 15rem; }
+.source-rate { display: flex; gap: 10px; align-items: center; }
+.source-rate input { flex: 1; }
+.source-rate span { width: 5rem; text-align: right; }
+.wizard-input { margin: 0; padding: 0; min-width: 0; border: 0; }
+.wizard-results .selected { background: var(--accent-tint); }
+.wizard-results label { display: flex; align-items: center; gap: 8px; cursor: pointer; }
+.wizard-results input { flex: none; }
+@media (max-width: 620px) {
+  .wizard-results :is(table,tbody,tr) { display: block; }
+  .wizard-results thead { display: none; }
+  .wizard-results tr { padding: 10px; }
+  .wizard-results td { display: flex; gap: 12px; justify-content: space-between; border: 0; padding: 2px 0; }
+  .wizard-results td[data-name]::before { content: attr(data-name); color: var(--secondary); }
+  .wizard-results label { font-weight: 580; margin-bottom: 6px; }
+}
+.builder .columns { grid-template-columns: minmax(0, 1fr) clamp(284px, 30%, 400px); }
+@container page (max-width: 840px) {
+  .builder .columns { grid-template-columns: minmax(0, 1fr); }
+  .builder-plan { position: static; max-height: none; overflow: visible; padding: 0; }
+  .builder-buttons { position: static; }
+}

@@ -1,0 +1,14 @@
+{
+  "Индивидуальные правки имеют приоритет над групповыми.": "Individual edits take precedence over group edits.",
+  "Такой группы нет.": "No images match this size.",
+  "Без подписей доступно безусловное обучение. Для управления текстом добавьте подписи или теги и сохраните версию.": "Train an unconditional model without captions. For text control, add captions or tags and save a new version.",
+  "Групповые правки ·": "Group edits ·",
+  "Отменить правку группы": "Undo group edit",
+  "Поиск по разрешению": "Find resolution",
+  "Показать размер": "Show resolution",
+  "Перейти на страницу": "Go to page",
+  "JPEG, PNG, BMP, WebP и статический GIF. До 24 Мп и 32 МиБ на файл. Для большого набора выберите папку.": "JPEG, PNG, BMP, WebP and still GIF. Up to 24 MP and 32 MiB per file. Select a folder for a large collection.",
+  "Ограничение на число изображений": "Image count limit",
+  "Максимум за один импорт": "Maximum per import",
+  "Защита от случайного выбора огромного каталога. Студия читает изображения с диска порциями.": "Prevents accidentally importing a huge directory. Studio reads image batches from disk."
+}

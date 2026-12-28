@@ -1,0 +1,16 @@
+.testing-choice { display:flex; align-items:end; min-width:0; gap:12px; }
+.testing-choice > :not(.btn) { flex:1; min-width:0; }
+.testing-choice .btn { flex-shrink:0; }
+.single-pick .testing-choice { max-width: 800px; }
+.arena-cards { align-items: stretch; }
+.arena-cards.multi { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr)); gap:var(--space); }
+.arena-cards .panel { display:flex; flex-direction:column; }
+.arena-cards .stack { flex:1; }
+.arena-response, .lab-text { white-space:pre-wrap; line-height:1.72; font-size:1.08rem; }
+.arena-response { flex:1; max-height:480px; min-height:110px; overflow:auto; }
+@container page (max-width: 840px) {
+  .compare-picks { grid-template-columns:minmax(0,1fr); }
+}
+@container page (max-width: 480px) {
+  .testing-choice { flex-direction:column; align-items:stretch; }
+}
