@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.6.0 · Windows x64
+
+[Русский](CHANGELOG.md) · [Download](https://github.com/Nexvorin/forge-ai-studio/releases/tag/v0.6.0) · [Migration](INSTALL.md#english) · [Verification](docs/v060/CHECKS.md#english)
+
+Changes since the previous public release, 0.3.0
+
+- All tools are available on first launch. Local workflows require no account. Hardware and model design determine which training configurations are feasible.
+- Builder combines data, vocabulary, graph editing, training, epoch comparisons and export. Save a recipe, branch a model and compare results.
+- The 3D print inspection tutorial covers grouping photos by part, AutoML, threshold selection and a confusion matrix.
+- Package a supported model as a Windows app. Choose photo inspection, local chat or a local API. A separate bot project template is also available.
+- The training wizard covers language, vision, image generation, audio and short video sequences. Video export is fixed. Save the finished clip and the model weights separately.
+- Added a project assistant, answer comparisons, teacher workflows, data preparation, revisions and a training queue.
+- Studio includes Academy, 11 themes, custom palettes and automatic suspension of background motion during computation.
+- CPU is included in the base install. An optional CUDA 13.2 environment is available for compatible NVIDIA hardware. Import an existing library into a new folder.
+
 ## 0.3.0 · Reforge · 28 December 2026
 
 [Русский](CHANGELOG.md) · [Release notes](docs/RELEASE.en.md) · [Tests](docs/TESTS.en.md) · [Limits](docs/LIMITS.en.md)

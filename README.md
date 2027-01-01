@@ -1,64 +1,90 @@
 <div align="center">
-
-<img src="docs/screenshots/v030/banner.png" width="100%" alt="Forge AI Studio · Reforge 0.3.0">
-
-<a href="https://github.com/Nexvorin/forge-ai-studio/releases/tag/v0.3.0"><img src="docs/screenshots/v030/version.png" width="73" alt="v0.3.0"></a> &nbsp; <a href="docs/INSTALL.en.md"><img src="docs/screenshots/v030/windows.png" width="112" alt="Windows x64"></a> &nbsp; <a href="LICENSE.txt"><img src="docs/screenshots/v030/terms.png" width="100" alt="Free application"></a>
-
-**Train neural networks on your PC. Start with a built-in lesson, no code or account required.**
-
-### [Download for Windows x64](https://github.com/Nexvorin/forge-ai-studio/releases/download/v0.3.0/Forge-AI-Studio-0.3.0-windows-x64.exe)
-
-[Русский](README.ru.md) · [Release notes](https://github.com/Nexvorin/forge-ai-studio/releases/tag/v0.3.0) · [SHA-256](https://github.com/Nexvorin/forge-ai-studio/releases/download/v0.3.0/SHA256SUMS) · [Install](docs/INSTALL.en.md) · [First lesson](docs/QUICKSTART.en.md)
-
+  <img src="docs/v060/media/forge.svg" width="70" height="73" alt="">
+  <h1>Forge AI Studio 0.6.0</h1>
+  <p><strong>Соберите нейросеть, обучите её на своём компьютере и передайте результат в виде приложения.</strong></p>
+  <p>Русский · <a href="README.en.md">English</a> &nbsp;·&nbsp; Windows x64 &nbsp;·&nbsp; CPU / NVIDIA CUDA</p>
+  <a href="https://github.com/Nexvorin/forge-ai-studio/releases/download/v0.6.0/Forge-AI-Studio-0.6.0-windows-x64.exe"><img src="docs/v060/media/download-ru.svg" alt="Скачать Forge AI Studio для Windows x64" width="344" height="62"></a>
+  <p><a href="https://github.com/Nexvorin/forge-ai-studio/releases/tag/v0.6.0">Все файлы релиза</a> &nbsp;·&nbsp; <a href="INSTALL.md#русский">Установка</a> &nbsp;·&nbsp; <a href="https://github.com/Nexvorin/forge-ai-studio/releases/download/v0.6.0/SHA256SUMS.txt">SHA-256</a> &nbsp;·&nbsp; <a href="GUIDE.md#русский">Руководство</a> &nbsp;·&nbsp; <a href="CHANGELOG.md">Что нового</a></p>
 </div>
 
-The installer is unsigned. Setup downloads another 342 MB for CPU use. [NVIDIA CUDA](docs/GPU.en.md) is optional.
+**Все инструменты бесплатны и доступны с первого запуска.** Для локальной работы достаточно установить программу. Первый проект можно пройти на процессоре, без учётной записи и без подключения к внешней модели.
 
-![Home, with three project types and two completed runs](docs/screenshots/v030/home-en.png)
+![Главная страница с выбором задачи, уроком и состоянием компьютера](docs/v060/media/studio-ru.webp)
 
-## What will you teach your model?
+## Первый проект за шесть шагов
 
-| Start with a lesson | Try it on your own data |
+Откройте **Конструктор → Бирки отправлений → Начать на CPU**. Нужно научить модель выбирать цвет бирки по городу назначения. В наборе 180 синтетических отправлений. Для обучения отведены 144, для выбора лучшей эпохи 18, ещё 18 остаются для итоговой проверки.
+
+1. В **Данных** сравните примеры с разными номерами посылок.
+2. Во вкладке **Словарь** создайте словарь и примените его к проекту.
+3. В **Архитектуре** проследите, как меняется размер тензора от эмбеддинга до выхода. Сделайте пробный прогон.
+4. В **Обучении** оставьте CPU и запустите обучение.
+5. В **Результатах** сравните ответы по эпохам. Введите новый номер посылки для знакомого города.
+6. В **Экспорте** сохраните веса и рецепт либо выберите **Создать приложение → Локальный чат**.
+
+[Смотреть весь пример в MP4 · 36 секунд](https://github.com/Nexvorin/forge-ai-studio/releases/download/v0.6.0/Forge-0.6.0-Builder.mp4) · [Пройти уроки в Академии](GUIDE.md#первый-запуск)
+
+![Как устроен граф трансформера в конструкторе](docs/v060/media/graph.gif)
+
+| Архитектура и размер сети | Графики и ответы по эпохам |
 | --- | --- |
-| [**Language**](docs/LANGUAGE.en.md) · Route a parcel from a short message | Train a Transformer, fine-tune with SFT or LoRA, compare replies and look up passages in local documents. |
-| [**Recognition**](docs/VISION.en.md) · Tell cats from dogs | Label photos with boxes or masks. Train for classification, detection or segmentation. Test on a new picture or video. |
-| [**Image generation**](docs/IMAGING.en.md) · Draw a small landscape from a caption | Build a U-Net or DiT, choose diffusion or Flow Matching and optionally add a VAE. Train with text now or [attach an encoder later](docs/ENCODERS.en.md). |
+| [![Проверка сети](docs/v060/media/network.webp)](docs/v060/media/network.webp) | [![График ошибки и результаты](docs/v060/media/curves.webp)](docs/v060/media/curves.webp) |
 
-## Your first run
+На контрольных запусках этой сборки и CPU, и CUDA дали 18 правильных ответов из 18. Это упражнение с тремя городами. Для своих данных важно проверить результат на независимой выборке.
 
-1. [Check the installer](docs/INSTALL.en.md) and choose a new local folder. Keep the CPU option for a first experiment.
-2. Open **Forge AI Studio.exe** in that folder. Select **Home → Start lesson** and prepare the 48 included cat and dog photos.
-3. Choose **Quick experiment**, train and then open **Validation**. Try the test split and compare the predictions with the labels. For a useful comparison, keep the same split when changing one setting.
-4. Reopen the result under **Projects**. Use **Basic** for guided steps or switch to **Pro** for architecture, learning rates and component controls.
+## Что можно сделать в студии
 
-Already using 0.2.0? [Copy your library safely](docs/MIGRATION.en.md) before resuming a project.
-
-## Inside the studio
-
-| [Training and validation](docs/VISION.en.md) | [Testing a new photo](docs/GALLERY.md) |
+| Задача | Инструменты и результат |
 | --- | --- |
-| ![A validation curve and a cat prediction during training](docs/screenshots/v030/training.png) | ![A dog predicted on the held-out split](docs/screenshots/v030/test-dog.png) |
-| [**Chat with a small Transformer**](docs/LANGUAGE.en.md) | [**Generate from a caption**](docs/IMAGING.en.md) |
-| ![The trained parcel model chooses the green bin](docs/screenshots/v030/language-chat-en.png) | ![A 48 by 32 sample enlarged in the studio](docs/screenshots/v030/generation.png) |
+| Обучить языковую модель | Подготовка текста, токенизаторы, обучение с нуля, дообучение на примерах, предпочтения, адаптеры и дистилляция. Проверка ответов, чат, поиск по документам. |
+| Сравнить архитектуры | Граф и таблица слоёв, контроль размерностей и памяти, история версий, сравнение запусков и AutoML в пределах заданного бюджета. |
+| Проверять фотографии | Обучите классификатор, сравните ошибки, подберите порог уверенности и отправляйте спорные снимки на ручную проверку. |
+| Работать с изображениями | Подготовьте собственные пары текста и изображений, попробуйте генерацию и доработку с маской. |
+| Работать со звуком и видео | Распознавание речи, работа с голосом, эффекты, подавление шума и короткие видеопоследовательности. Клип MP4 и веса модели экспортируются отдельно. |
+| Управлять проектом | Версии данных и моделей, очередь, контрольные точки, отчёты, перенос библиотеки и наблюдение за RAM, VRAM и загрузкой устройств. |
+| Настроить рабочее место | Обычный и расширенный режимы, 11 тем, собственная палитра и отключаемые эффекты. Во время вычислений фон приостанавливается. |
+| Подключить помощника | Локальные планы работы, совместимый сервер модели или внешний клиент через MCP. Перед запуском можно проверить шаги и файлы проекта. |
 
-[Open the gallery](docs/GALLERY.md) · [Watch startup](docs/screenshots/v030/startup.gif) · [Watch training](docs/screenshots/v030/training.gif) · [Explore the ten lessons](docs/screenshots/v030/lessons-en.png)
+## От задачи до приложения
 
-The classifier shown used a compatible ResNet-18 with imported weights. It got **4 of 4** test photos right. A small network trained from scratch got **3 of 4**. Each photo changes the score by 25 percentage points. The built-in generator learned from 54 synthetic landscapes at **48 × 32**. The gallery shows its enlarged output. Home illustrations are artwork.
+В конструкторе выберите **Проверка 3D-печати → Описать задачу**. Обучите классификатор на двух ракурсах каждой из 80 учебных деталей. Сравните кандидатов AutoML и откройте матрицу ошибок. Если система пропускает дефекты, проверьте порог на валидационной выборке и оцените его на новых деталях. В примере модель присваивает метку всему снимку. Для промышленного применения нужна отдельная проверка на реальных изделиях.
 
-## What you need
+| Сравнение запусков AutoML | Разбор пропущенного дефекта |
+| --- | --- |
+| [![Три варианта модели](docs/v060/media/automl.webp)](docs/v060/media/automl.webp) | [![Матрица ошибок и пример](docs/v060/media/photo.webp)](docs/v060/media/photo.webp) |
 
-- **Windows x64**, tested on Windows 11, and the Microsoft Visual C++ x64 runtime. Setup includes Python. Allow 3 GiB of free disk space plus room for your projects.
-- **CPU** works for all three introductory examples. After setup the lessons run locally. [Offline installation](docs/INSTALL.en.md#offline-installation) is available with verified archives.
-- **Optional NVIDIA acceleration** needs a compatible driver, a 2.26 GB download and another 10 GiB of free disk space. [Check your hardware](docs/HARDWARE.en.md) before increasing the batch size.
+![Настройки самостоятельного приложения и предварительный просмотр](docs/v060/media/export.webp)
 
-## Limits and next steps
+**Веса и рецепт** нужны для продолжения работы над моделью. **Создать приложение** упаковывает модель вместе с готовой оболочкой. Можно настроить название, значок, язык и доступные для шаблона параметры.
 
-The tested models are small. Billion-parameter configurations were assessed by calculation. A tiny text-conditioned model passed 80 of 80 checks on held-out examples with familiar descriptions, but only 1 of 80 on combinations it had never encountered. See [measurements](docs/IMAGING.en.md), [test scope](docs/TESTS.en.md) and [known limitations](docs/LIMITS.en.md).
+- **Проверка фото** даёт `Inspect.exe` для отдельных файлов и папок, с выгрузкой CSV.
+- **Локальный чат** даёт `Chat.exe` для диалога с обученной моделью. Её знания зависят от примеров обучения.
+- **Локальный API** даёт `Local API.exe` для запросов с этого же компьютера и пример клиента.
+- **Проект бота** содержит код для Telegram и автономный тест. Для живого подключения владелец бота настраивает сеть, токен и список пользователей.
 
-Next priorities include testing more hardware, evaluating larger training runs and improving text control on unfamiliar combinations. There is no release date for these experiments.
+Для первых трёх вариантов передавайте **папку целиком** с ресурсами и уведомлениями. Если веса включены, на совместимом Windows x64 не требуется отдельно ставить Studio или Python. У сторонних весов и данных могут быть собственные условия передачи.
 
-[All guides](GUIDE.md#english) · [FAQ](docs/FAQ.en.md) · [Formats](docs/FORMATS.en.md) · [Troubleshooting](docs/TROUBLESHOOTING.en.md) · [Changelog](CHANGELOG.en.md) · [0.2.0 archive](https://github.com/Nexvorin/forge-ai-studio/releases/tag/v0.2.0)
+<details>
+<summary><b>Галерея и примеры</b></summary>
 
-[Privacy](PRIVACY.en.md) · [Report a security issue](SECURITY.en.md) · [Security review](docs/SECURITY-REVIEW.en.md) · [Build guide](docs/BUILD.en.md) · [Components](THIRD_PARTY_NOTICES.md)
+| Свои данные для генерации | Темы и эффекты |
+| --- | --- |
+| ![Настройка изображений](docs/v060/media/generate.webp) | ![Палитра и настройки эффектов](docs/v060/media/style.webp) |
 
-The [free application license](LICENSE.txt) does not grant redistribution rights for modified Forge source. Electron uses FFmpeg under LGPL 2.1 or later. [Corresponding FFmpeg source and patches](https://github.com/Nexvorin/forge-ai-studio/releases/download/v0.3.0/Forge-0.3.0-FFmpeg-source.zip).
+[Стартовая страница конструктора](docs/v060/media/academy.webp) · [Архивный GIF обучения классификатора, интерфейс 0.3.0](docs/screenshots/v030/training.gif)
+
+</details>
+
+## Установка и перенос
+
+- **Windows x64** и [библиотеки Microsoft Visual C++ x64](https://learn.microsoft.com/ru-ru/cpp/windows/latest-supported-vc-redist?view=msvc-170). Для базовой установки оставьте 3 ГиБ, для CUDA 13.2 на совместимой NVIDIA ещё 10 ГиБ. Данные и контрольные точки требуют отдельного места.
+- [Скачайте установщик](https://github.com/Nexvorin/forge-ai-studio/releases/download/v0.6.0/Forge-AI-Studio-0.6.0-windows-x64.exe) и [сверьте SHA-256](INSTALL.md#русский). Установщик без подписи издателя Windows. При обычной установке мастер догрузит около 390 МБ. Для CUDA понадобится ещё около 2,26 ГБ. Доступна [установка без сети](INSTALL.md#русский).
+- Если у вас есть проекты, сначала сделайте резервную копию. Устанавливайте в новую папку. Для переноса используйте **Хранилище → Импорт библиотеки**. Подробности в [руководстве](GUIDE.md#библиотека-и-откат).
+
+Размер сети и контекст зависят от архитектуры, памяти и выбранного режима обучения. Расчёт для крупной модели помогает оценить ресурсы до запуска. Он не гарантирует, что задача поместится на вашем компьютере.
+
+## Документация
+
+[Результаты проверок](docs/v060/CHECKS.md#русский) · [Конфиденциальность](PRIVACY.md) · [Безопасность](SECURITY.md) · [Условия использования](LICENSE.txt) · [Сторонние компоненты](THIRD_PARTY_NOTICES.md)
+
+Forge AI Studio можно использовать и для коммерческих задач. Исходный код версии 0.6.0 остаётся закрытым. Ранее опубликованные файлы разработки в этом репозитории относятся к предыдущей версии. Для установки 0.6.0 выбирайте EXE из [релиза](https://github.com/Nexvorin/forge-ai-studio/releases/tag/v0.6.0).

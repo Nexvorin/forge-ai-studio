@@ -1,39 +1,53 @@
-# Forge AI Studio 0.3.0 · Reforge · Windows x64
+# Forge AI Studio 0.6.0 · Windows x64
 
-[English](#english) · [Русский](#русский) · [v0.3.0](https://github.com/Nexvorin/forge-ai-studio/releases/tag/v0.3.0) · [SHA256SUMS](https://github.com/Nexvorin/forge-ai-studio/releases/download/v0.3.0/SHA256SUMS)
-
-**Forge-AI-Studio-0.3.0-windows-x64.exe** · 71 480 955 bytes
-
-SHA-256
-
-```text
-cbce8db975df86ca0db09da5faff1ceb32e60a77eec5d1f4c229b85f8fe99ae2
-```
-
-PowerShell
-
-```powershell
-Get-FileHash -LiteralPath '.\Forge-AI-Studio-0.3.0-windows-x64.exe' -Algorithm SHA256
-```
-
-## English
-
-1. Download the [installer](https://github.com/Nexvorin/forge-ai-studio/releases/download/v0.3.0/Forge-AI-Studio-0.3.0-windows-x64.exe) from the [official release](https://github.com/Nexvorin/forge-ai-studio/releases/tag/v0.3.0). It is **unsigned**. Confirm the source and verify the full digest with the command above before running it. Stop if the digest differs. Keep Windows security protections enabled.
-2. Use a standard Windows x64 account with the Microsoft Visual C++ x64 runtime. Choose a language and a **new local folder**. CPU setup requires 3 GiB free and downloads six verified archives, about 342 MB. No system Python is needed.
-3. At the end of setup, launch Studio. For subsequent launches open **Forge AI Studio.exe** in the installation folder. Press **Start lesson** on Home. Setup creates no shortcuts.
-4. To add NVIDIA CUDA 13.2, finish all jobs, close Studio, reopen this same installer, select CUDA and point it at this installation. Allow 2.26 GB of downloads and another 10 GiB of free space. Check **Hardware → Test GPU**, then select the GPU under **Device**. Select CPU again to switch back.
-5. For 0.2.0, back up your library, install in a separate folder and use **Settings → Storage → Import library**. For removal, close Studio and run **Uninstall.exe** from its folder. Keep your backups.
-
-[Offline installation and troubleshooting](https://github.com/Nexvorin/forge-ai-studio/blob/v0.3.0/docs/INSTALL.en.md) · [GPU](https://github.com/Nexvorin/forge-ai-studio/blob/v0.3.0/docs/GPU.en.md) · [Terms](https://github.com/Nexvorin/forge-ai-studio/blob/v0.3.0/LICENSE.txt)
+[Русский](#русский) · [English](#english) · [GitHub Releases](https://github.com/Nexvorin/forge-ai-studio/releases/tag/v0.6.0) · [SHA256SUMS.txt](https://github.com/Nexvorin/forge-ai-studio/releases/download/v0.6.0/SHA256SUMS.txt)
 
 ## Русский
 
-1. Скачайте [установщик](https://github.com/Nexvorin/forge-ai-studio/releases/download/v0.3.0/Forge-AI-Studio-0.3.0-windows-x64.exe) со [страницы выпуска](https://github.com/Nexvorin/forge-ai-studio/releases/tag/v0.3.0). Файл **без цифровой подписи**. Проверьте источник и сравните все 64 символа SHA-256 с помощью команды выше. При несовпадении остановитесь. Оставьте защиту Windows включённой.
-2. Используйте обычную учётную запись Windows x64 со средой Microsoft Visual C++ x64. Выберите язык и **новую локальную папку**. Для установки CPU нужны 3 ГиБ и загрузка шести проверяемых архивов общим объёмом около 342 МБ. Устанавливать системный Python не нужно.
-3. Запустите студию на последней странице мастера. Для следующих запусков открывайте **Forge AI Studio.exe** в папке установки. На главной нажмите **Начать урок**. Мастер не создаёт ярлыки.
-4. Чтобы добавить NVIDIA CUDA 13.2, завершите задания, закройте студию, снова запустите тот же установщик, отметьте CUDA и выберите папку готовой установки. Потребуется загрузить 2,26 ГБ и выделить ещё 10 ГиБ. Нажмите **Оборудование → Проверить GPU**, затем укажите видеокарту в поле **Устройство**. Для возврата выберите CPU.
-5. При переходе с 0.2.0 создайте резервную копию, установите новую версию в другую папку и откройте **Настройки → Хранилище → Импорт библиотеки**. Для удаления закройте программу и запустите **Uninstall.exe** из её папки. Сохраните резервные копии.
+### Установка
 
-[Офлайн-установка и помощь](https://github.com/Nexvorin/forge-ai-studio/blob/v0.3.0/docs/INSTALL.md) · [GPU](https://github.com/Nexvorin/forge-ai-studio/blob/v0.3.0/docs/GPU.md) · [Условия](https://github.com/Nexvorin/forge-ai-studio/blob/v0.3.0/LICENSE.txt)
+1. Сохраните проекты. Нужны Windows x64 и [Microsoft Visual C++ x64](https://learn.microsoft.com/ru-ru/cpp/windows/latest-supported-vc-redist?view=msvc-170). Для базовой установки оставьте минимум 3 ГиБ. Для CUDA 13.2 понадобится совместимая NVIDIA с подходящим драйвером и ещё 10 ГиБ. Для датасетов, моделей и контрольных точек выделите отдельное место.
+2. Скачайте [Forge-AI-Studio-0.6.0-windows-x64.exe](https://github.com/Nexvorin/forge-ai-studio/releases/download/v0.6.0/Forge-AI-Studio-0.6.0-windows-x64.exe) (97 664 616 байт). В папке загрузки выполните в PowerShell следующую команду. Сравните результат со всей строкой под командой и с [манифестом](https://github.com/Nexvorin/forge-ai-studio/releases/download/v0.6.0/SHA256SUMS.txt). Если значения различаются, не запускайте файл.
 
-Electron uses FFmpeg under LGPL 2.1 or later. [Source and patches / Исходники и патчи](https://github.com/Nexvorin/forge-ai-studio/releases/download/v0.3.0/Forge-0.3.0-FFmpeg-source.zip).
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\Forge-AI-Studio-0.6.0-windows-x64.exe"
+```
+
+`9c6183be6ff50433e3b288722f6959977befb0d7276dde050b8ddeeacdc5ee8e`
+
+3. Установщик не имеет подписи издателя Windows. Не отключайте защиту системы. Запустите проверенный файл, выберите язык и новую локальную папку с путём до 88 символов. Для CPU хватает стандартной установки. Выберите CUDA при необходимости. Установщик не меняет драйверы.
+4. Мастер проверяет десять архивов объёмом около 390 МБ. Для CUDA дополнительно загружается около 2,26 ГБ. Дождитесь окончания распаковки. Запустите `Forge AI Studio.exe` из папки установки или через созданный ярлык.
+5. Откройте **Конструктор → Академия** или **Бирки отправлений → Начать на CPU**. Идите по вкладкам слева направо. [Подробный пример](GUIDE.md#первый-запуск).
+
+### Если компьютер без сети
+
+На компьютере с доступом в интернет скачайте файлы [основного списка](docs/v060/upstream.json), при необходимости добавьте [список CUDA](docs/v060/cuda.json). В каждой строке указаны URL, SHA-256 и размер в байтах. Сохраните архивы без распаковки в папку `Forge-Packages` рядом с установщиком. Имена должны совпадать с именами в URL после декодирования, включая знак `+`. Перенесите этот комплект на другой компьютер и запустите `.\Forge-AI-Studio-0.6.0-windows-x64.exe /OFFLINE` из PowerShell. При несовпадении размера или хеша замените повреждённый архив оригиналом.
+
+### Переход с предыдущей версии
+
+Завершите задачи и сохраните всю папку библиотеки с `studio.sqlite3`. Для переноса из версий 0.2.0–0.5.0 выберите **Хранилище → Импорт библиотеки**, укажите исходную библиотеку и новую папку. Проверьте копию до удаления прежней установки. Для возврата откройте исходную библиотеку в прежней версии. Не открывайте новую копию старой программой. Для удаления программы закройте её и запустите `Uninstall.exe` в папке установки.
+
+## English
+
+### Setup
+
+1. Back up your work. Use Windows x64 and the [Microsoft Visual C++ x64 runtime](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170). Allow at least 3 GiB for the base install. Optional CUDA 13.2 requires compatible NVIDIA hardware, a suitable driver and another 10 GiB. Keep additional space for datasets, models and checkpoints.
+2. Download [Forge-AI-Studio-0.6.0-windows-x64.exe](https://github.com/Nexvorin/forge-ai-studio/releases/download/v0.6.0/Forge-AI-Studio-0.6.0-windows-x64.exe) (97,664,616 bytes). Run this PowerShell command in the download folder. Compare the entire result with the value below and the [manifest](https://github.com/Nexvorin/forge-ai-studio/releases/download/v0.6.0/SHA256SUMS.txt). If they differ, do not run the file.
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath ".\Forge-AI-Studio-0.6.0-windows-x64.exe"
+```
+
+`9c6183be6ff50433e3b288722f6959977befb0d7276dde050b8ddeeacdc5ee8e`
+
+3. Setup has no Windows publisher signature. Keep Windows security enabled. Launch the verified installer, choose your language and select a new local folder with a path of up to 88 characters. The default installation supports CPU. Select CUDA if needed. Setup leaves drivers unchanged.
+4. The wizard checks ten archives totalling about 390 MB. CUDA requires roughly 2.26 GB more. Wait for extraction to finish, then launch `Forge AI Studio.exe` from the installation folder or the shortcut.
+5. Open **Builder → Academy** or **Parcel labels → Start on CPU** and follow the tabs from left to right. [First project](GUIDE.md#first-launch).
+
+### Offline installation
+
+On a connected PC download the files in the [base list](docs/v060/upstream.json) and optionally the [CUDA list](docs/v060/cuda.json). Each entry contains a URL, SHA-256 and size in bytes. Keep the archives intact in a folder named `Forge-Packages` next to setup. Preserve the decoded filenames, including the `+` sign. Transfer the folder and setup together, then run `.\Forge-AI-Studio-0.6.0-windows-x64.exe /OFFLINE` in PowerShell. Replace any archive whose hash or size differs with the original file.
+
+### Migrating a library
+
+Finish all jobs and back up the whole folder containing `studio.sqlite3`. To migrate from versions 0.2.0 through 0.5.0, use **Storage → Import library**, choose the old library and a fresh destination. Check the copy before removing your old installation. To roll back, open the original library with the previous version. Avoid opening a migrated copy in an old build. To uninstall, close Studio and run `Uninstall.exe` in its installation folder.

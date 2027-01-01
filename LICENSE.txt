@@ -1,31 +1,31 @@
-Forge AI Studio 0.3.0 Reforge
-Copyright © 2026 Forge AI Studio contributors
+Forge AI Studio 0.6.0
+Copyright © 2026–2027 Forge AI Studio contributors
 
-Бесплатная лицензия на приложение
+Условия бесплатного использования и распространения
 
-Правообладатели разрешают бесплатно устанавливать и использовать эту версию для личной, образовательной, исследовательской и коммерческой работы. Можно создавать резервные копии и передавать неизменённый полный установщик бесплатно вместе с условиями и уведомлениями о компонентах. Плата, регистрация и подписка для этой версии не требуются.
+Правообладатели разрешают всем пользователям безвозмездно устанавливать и запускать все функции Forge AI Studio 0.6.0 на любом числе совместимых компьютеров в любой стране в течение всего срока действия исключительных прав. Разрешены личные, образовательные, исследовательские и коммерческие задачи, а также резервное копирование.
 
-Права на исходный код приложения, торговые обозначения и распространение изменённых сборок не передаются. Обязательные права по применимому законодательству сохраняются. Эта лицензия не распространяется на сторонние компоненты. Их собственные лицензии сохраняют силу, включая права на изменение, отладку и распространение, когда это разрешено. См. FORGE-THIRD-PARTY.txt.
+Можно бесплатно передавать полный неизменённый официальный установщик с этой лицензией и уведомлениями об авторских правах. Исходный код Forge остаётся закрытым. Разрешение на распространение модифицированных сборок Studio и использование названия для обозначения собственных продуктов не предоставляется. Это не ограничивает обязательные права пользователя и отдельные права на сторонние компоненты.
 
-Примеры routes-ru.jsonl и routes-en.jsonl разрешено копировать, изменять и использовать для обучения и распространения без платы. Права на ваши материалы и результаты остаются у соответствующих правообладателей. Перед загрузкой, обучением и публикацией проверяйте условия источников, моделей и датасетов.
+Можно использовать, изменять и распространять созданные в Studio результаты, включая экспортированные приложения и сгенерированный для них код, в том числе в коммерческих целях, в пределах прав, принадлежащих авторам Forge. Образцы routes-ru.jsonl и routes-en.jsonl можно копировать, изменять, распространять и использовать для обучения. Для передачи данных, весов, записей, словарей и сторонних библиотек нужны соответствующие права. Сохраняйте обязательные уведомления.
 
-Программа предоставляется как есть. Насколько допускает применимое право, гарантии и ответственность за ущерб исключаются. Храните резервные копии. Условия будущих версий не изменяют это разрешение для версии 0.3.0.
+Проверяйте результаты и храните резервные копии. В пределах, допускаемых законом, программа предоставляется как есть, без гарантий точности результатов и доступности сторонних сервисов. Предыдущие версии сохраняют свои условия. Права третьих лиц определяются их лицензиями. Сведения о компонентах приведены в FORGE-THIRD-PARTY.txt и FORGE-NOTICES.txt.
 
-Free binary license
+Terms of use and distribution at no charge
 
-The copyright holders grant permission to install and use this version free of charge for personal, educational, research and commercial work. You may make backup copies and share the complete unmodified installer at no charge with these terms and component notices. This version requires no payment, registration or subscription.
+The rights holders grant everyone a worldwide, royalty-free, nonexclusive licence to install and run all features of Forge AI Studio 0.6.0 on any number of compatible computers for the duration of the applicable copyrights. Personal, educational, research and commercial use and backups are permitted.
 
-No rights are granted to the application source, trademarks or distribution of modified builds. Mandatory rights under applicable law remain unaffected. Third-party components retain their own terms, including any rights to modification, debugging and redistribution. See FORGE-THIRD-PARTY.txt.
+You may share the complete, unchanged official installer at no charge with this licence and copyright notices intact. Forge source code remains proprietary. No permission is granted to distribute modified Studio builds or to use the Forge name to brand other products. Mandatory user rights and separate rights in third-party components are preserved.
 
-You may copy, modify, train on and redistribute the examples routes-ru.jsonl and routes-en.jsonl at no charge. The respective owners retain rights to your materials and outputs. Check model, dataset and source terms before downloading, training or publishing.
+To the extent of the rights held by the Forge authors, you may use, modify and distribute outputs, including exported applications and code generated for them, for commercial and other purposes. You may copy, modify, distribute and train on routes-ru.jsonl and routes-en.jsonl. Obtain the necessary rights to redistribute datasets, weights, recordings, vocabularies and third-party libraries. Keep all required notices.
 
-This application is provided as is. All warranties and liability for damages are disclaimed to the extent permitted by law. Keep backups. Terms for future versions do not change this permission for 0.3.0.
+Verify outputs and keep backups. To the extent permitted by law, the software is supplied as is, without warranties of accuracy or availability of external services. Earlier versions retain their existing terms. Third-party components remain subject to their own licences. See FORGE-THIRD-PARTY.txt and FORGE-NOTICES.txt.
 
 Отдельная установка компонентов / Separate component installation
 
-Для установки требуется загрузка Electron, PyTorch, NumPy, PyArrow, Pillow и SentencePiece с GitHub, PyTorch и PyPI либо локальные оригинальные архивы. Их лицензии применяются отдельно. FFmpeg в составе Electron доступен на условиях LGPL 2.1 или более поздней версии, включая право на замену и отладку изменений. При выборе CUDA ознакомьтесь с условиями NVIDIA.
+Для установки требуется загрузка Electron, PyTorch, NumPy, PyArrow, Pillow, SentencePiece, PyAV, ONNX Runtime, FlatBuffers и Protobuf с GitHub, PyTorch и PyPI либо локальные оригинальные архивы. Их лицензии применяются отдельно. FFmpeg в составе Electron доступен на условиях LGPL 2.1 или более поздней версии, включая право на замену и отладку изменений. При выборе CUDA ознакомьтесь с условиями NVIDIA.
 
-Setup uses separate upstream downloads from GitHub, PyTorch and PyPI or the original local archives. Electron, PyTorch, NumPy, PyArrow, Pillow and SentencePiece retain their own terms. FFmpeg in Electron is covered by LGPL 2.1 or later. Modification, replacement and reverse engineering to debug changes are allowed. Review NVIDIA terms before selecting CUDA.
+Setup uses separate upstream downloads from GitHub, PyTorch and PyPI or the original local archives. Electron, PyTorch, NumPy, PyArrow, Pillow, SentencePiece, PyAV, ONNX Runtime, FlatBuffers and Protobuf retain their own terms. FFmpeg in Electron is covered by LGPL 2.1 or later. Modification, replacement and reverse engineering to debug changes are allowed. Review NVIDIA terms before selecting CUDA.
 
 https://github.com/electron/electron/releases/tag/v45.8.2
 https://ffmpeg.org/legal.html
